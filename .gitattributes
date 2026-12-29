@@ -1,0 +1,5 @@
+# Preserve bytes of the reproducible release sources and artifacts.
+* -text
+*.pdf binary
+*.png binary
+*.zip binary

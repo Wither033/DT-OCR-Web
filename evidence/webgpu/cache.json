@@ -1,0 +1,81 @@
+{
+  "before": {
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "pciDevice": "0x280310DE",
+    "driver": "610.47",
+    "gpuPercent": 29,
+    "usedMiB": 2011,
+    "freeMiB": 5939,
+    "totalMiB": 8188,
+    "at": "2026-12-29T13:34:15.506Z"
+  },
+  "browser": "159.0.8154.113",
+  "devices": [
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVersion": "10.0.22621.4830"
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1047)",
+  "status": "enabled",
+  "adapter": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "",
+    "description": "",
+    "isFallbackAdapter": false,
+    "shaderF16": true,
+    "subgroups": true,
+    "maxBufferSize": 2147483648,
+    "maxStorageBufferBindingSize": 2147483644,
+    "online": true,
+    "isolated": true,
+    "serviceWorker": true
+  },
+  "staticServerClosedBeforeNavigation": false,
+  "foreign": [],
+  "errors": [],
+  "cache": {
+    "cached": true,
+    "models": [
+      {
+        "key": "language",
+        "file": "DT-OCR-1.0-Q8_0.gguf",
+        "bytes": 811841472,
+        "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+      },
+      {
+        "key": "vision",
+        "file": "mmproj-DT-OCR-1.0-f16.gguf",
+        "bytes": 204986912,
+        "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+      },
+      {
+        "key": "layout",
+        "file": "PP-DocLayoutV4.onnx",
+        "bytes": 136832715,
+        "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+        "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+        "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+        "remote": "inference.onnx"
+      }
+    ],
+    "shell": [
+      "dtocr-shell-0e4717ad8c4494da"
+    ]
+  }
+}

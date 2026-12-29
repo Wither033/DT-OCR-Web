@@ -1,0 +1,542 @@
+{
+  "before": {
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "pciDevice": "0x280310DE",
+    "driver": "610.47",
+    "gpuPercent": 25,
+    "usedMiB": 1882,
+    "freeMiB": 6068,
+    "totalMiB": 8188,
+    "at": "2026-12-29T13:34:40.892Z"
+  },
+  "browser": "159.0.8154.113",
+  "devices": [
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVersion": "10.0.22621.4830"
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1047)",
+  "status": "enabled",
+  "adapter": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "",
+    "description": "",
+    "isFallbackAdapter": false,
+    "shaderF16": true,
+    "subgroups": true,
+    "maxBufferSize": 2147483648,
+    "maxStorageBufferBindingSize": 2147483644,
+    "online": false,
+    "isolated": true,
+    "serviceWorker": true
+  },
+  "staticServerClosedBeforeNavigation": true,
+  "foreign": [],
+  "errors": [],
+  "wasmSha256": "4479bbad00e1d88b434c846313ceac3e47b4fb96107e691546e78ea3d99f62f5",
+  "control": {
+    "file": "chinese.png",
+    "info": {
+      "name": "DT OCR 1.0",
+      "architecture": "qwen35",
+      "vision": true,
+      "layers": 24,
+      "vocab": 248320,
+      "context": 8192,
+      "backend": "CPU · WASM",
+      "device": {
+        "requested": "cpu",
+        "adapter": null,
+        "offloaded": 0,
+        "total": 25,
+        "vision": "CPU",
+        "kvRowsFusion": "enabled",
+        "layout": "CPU · WASM",
+        "language": "CPU",
+        "label": "CPU · WASM"
+      },
+      "threads": 2,
+      "llamaCpp": "b13358-08c00f2",
+      "runtime": "wllama 4.1.0",
+      "deviceLog": [
+        "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "load_tensors:          CPU model buffer size =   763.78 MiB",
+        "llama_context:        CPU  output buffer size =     0.95 MiB",
+        "llama_kv_cache:        CPU KV buffer size =    96.00 MiB",
+        "llama_memory_recurrent:        CPU RS buffer size =    19.27 MiB",
+        "resolve_fused_ops: Flash Attention enabled",
+        "resolve_fused_ops: Flash Attention over K/V rows enabled",
+        "resolve_fused_ops: resolving fused DeepSeek V4 HC support:",
+        "resolve_fused_ops: fused DeepSeek V4 HC pre enabled",
+        "resolve_fused_ops: fused DeepSeek V4 HC comb enabled",
+        "resolve_fused_ops: fused DeepSeek V4 HC post enabled",
+        "sched_reserve:        CPU compute buffer size =    32.11 MiB",
+        "mtmd_backends: using CPU backend"
+      ]
+    },
+    "models": [
+      {
+        "key": "language",
+        "file": "DT-OCR-1.0-Q8_0.gguf",
+        "bytes": 811841472,
+        "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+      },
+      {
+        "key": "vision",
+        "file": "mmproj-DT-OCR-1.0-f16.gguf",
+        "bytes": 204986912,
+        "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+      },
+      {
+        "key": "layout",
+        "file": "PP-DocLayoutV4.onnx",
+        "bytes": 136832715,
+        "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+        "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+        "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+        "remote": "inference.onnx"
+      }
+    ],
+    "before": {
+      "adapters": [],
+      "devices": [],
+      "hooks": [
+        {
+          "type": "CPU",
+          "index": 7208,
+          "functionIndex": 10401
+        },
+        {
+          "type": "WebGPU",
+          "index": 7560,
+          "functionIndex": 10286
+        }
+      ],
+      "graphs": {
+        "CPU": 1,
+        "WebGPU": 0
+      },
+      "nodes": {
+        "CPU": {
+          "GET_ROWS": 40,
+          "RMS_NORM": 115,
+          "MUL": 121,
+          "FILL": 36,
+          "CPY": 108,
+          "MUL_MAT": 151,
+          "CONCAT": 18,
+          "SSM_CONV": 18,
+          "UNARY": 78,
+          "SCALE": 36,
+          "ADD": 66,
+          "GATED_DELTA_NET": 18,
+          "GLU": 24,
+          "ROPE": 12,
+          "SET_ROWS": 12,
+          "FLASH_ATTN_EXT": 6,
+          "CONT": 6
+        },
+        "WebGPU": {}
+      },
+      "examples": {
+        "CPU": {
+          "GET_ROWS": [
+            "model.input_embed",
+            "node_10",
+            "node_29",
+            "node_81",
+            "node_100",
+            "node_152"
+          ],
+          "RMS_NORM": [
+            "norm-0",
+            "node_40",
+            "node_43",
+            "norm-1",
+            "node_111",
+            "node_114"
+          ],
+          "MUL": [
+            "attn_norm-0",
+            "gate-0",
+            "node_61",
+            "node_65",
+            "attn_post_norm-0",
+            "attn_norm-1"
+          ],
+          "FILL": [
+            "cache_r_l0 (reshaped) (view) (view)",
+            "cache_s_l0 (reshaped) (view) (view)",
+            "cache_r_l1 (reshaped) (view) (view)",
+            "cache_s_l1 (reshaped) (view) (view)",
+            "cache_r_l2 (reshaped) (view) (view)",
+            "cache_s_l2 (reshaped) (view) (view)"
+          ],
+          "CPY": [
+            "cache_r_l0 (reshaped) (view) (copy of  (view))",
+            "cache_r_l0 (view) (copy of node_10 (view))",
+            "cache_r_l0 (view) (copy of conv_input-0 (view))",
+            "cache_s_l0 (reshaped) (view) (copy of  (view))",
+            "cache_s_l0 (view) (copy of node_29 (view))",
+            "cache_s_l0 (view) (copy of new_state-0)"
+          ],
+          "MUL_MAT": [
+            "linear_attn_qkvz-0",
+            "beta_alpha-0",
+            "linear_attn_out-0",
+            "ffn_gate-0",
+            "ffn_up-0",
+            "ffn_out-0"
+          ],
+          "CONCAT": [
+            "conv_input-0",
+            "conv_input-1",
+            "conv_input-2",
+            "conv_input-4",
+            "conv_input-5",
+            "conv_input-6"
+          ],
+          "SSM_CONV": [
+            "conv_output_raw-0",
+            "conv_output_raw-1",
+            "conv_output_raw-2",
+            "conv_output_raw-4",
+            "conv_output_raw-5",
+            "conv_output_raw-6"
+          ],
+          "UNARY": [
+            "conv_output_silu-0",
+            "a_softplus-0",
+            "beta_sigmoid-0",
+            "node_64",
+            "conv_output_silu-1",
+            "a_softplus-1"
+          ],
+          "SCALE": [
+            "q_conv_predelta-0",
+            "k_conv_predelta-0",
+            "q_conv_predelta-1",
+            "k_conv_predelta-1",
+            "q_conv_predelta-2",
+            "k_conv_predelta-2"
+          ],
+          "ADD": [
+            "node_48",
+            "attn_residual-0",
+            "l_out-0",
+            "node_119",
+            "attn_residual-1",
+            "l_out-1"
+          ],
+          "GATED_DELTA_NET": [
+            "node_55",
+            "node_126",
+            "node_197",
+            "node_307",
+            "node_378",
+            "node_449"
+          ],
+          "GLU": [
+            "ffn_swiglu-0",
+            "ffn_swiglu-1",
+            "ffn_swiglu-2",
+            "ffn_swiglu-3",
+            "ffn_swiglu-4",
+            "ffn_swiglu-5"
+          ],
+          "ROPE": [
+            "Qcur-3",
+            "Kcur-3",
+            "Qcur-7",
+            "Kcur-7",
+            "Qcur-11",
+            "Kcur-11"
+          ],
+          "SET_ROWS": [
+            "cache_k_l3 (view)",
+            "cache_v_l3 (view)",
+            "cache_k_l7 (view)",
+            "cache_v_l7 (view)",
+            "cache_k_l11 (view)",
+            "cache_v_l11 (view)"
+          ],
+          "FLASH_ATTN_EXT": [
+            "node_242",
+            "node_494",
+            "node_746",
+            "node_998",
+            "node_1250",
+            "node_1502"
+          ],
+          "CONT": [
+            "gate_reshaped-3",
+            "gate_reshaped-7",
+            "gate_reshaped-11",
+            "gate_reshaped-15",
+            "gate_reshaped-19",
+            "gate_reshaped-23"
+          ]
+        },
+        "WebGPU": {}
+      },
+      "commands": {
+        "dispatch": 0,
+        "indirect": 0,
+        "submit": 0
+      },
+      "pipelines": {},
+      "errors": [],
+      "messages": [
+        "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+        "load_tensors: offloading 0 repeating layers to GPU",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "load_tensors:          CPU model buffer size =   763.78 MiB",
+        "llama_context:        CPU  output buffer size =     0.95 MiB",
+        "llama_kv_cache:        CPU KV buffer size =    96.00 MiB",
+        "llama_memory_recurrent:        CPU RS buffer size =    19.27 MiB",
+        "sched_reserve:        CPU compute buffer size =    32.11 MiB",
+        "mtmd_backends: using CPU backend"
+      ]
+    },
+    "after": {
+      "adapters": [],
+      "devices": [],
+      "hooks": [
+        {
+          "type": "CPU",
+          "index": 7208,
+          "functionIndex": 10401
+        },
+        {
+          "type": "WebGPU",
+          "index": 7560,
+          "functionIndex": 10286
+        }
+      ],
+      "graphs": {
+        "CPU": 14,
+        "WebGPU": 0
+      },
+      "nodes": {
+        "CPU": {
+          "GET_ROWS": 519,
+          "RMS_NORM": 1495,
+          "MUL": 1598,
+          "FILL": 468,
+          "CPY": 1428,
+          "MUL_MAT": 2015,
+          "CONCAT": 234,
+          "SSM_CONV": 234,
+          "UNARY": 1027,
+          "SCALE": 468,
+          "ADD": 960,
+          "GATED_DELTA_NET": 234,
+          "GLU": 312,
+          "ROPE": 180,
+          "SET_ROWS": 156,
+          "FLASH_ATTN_EXT": 90,
+          "CONT": 85,
+          "IM2COL": 2,
+          "UPSCALE": 1,
+          "NORM": 25
+        },
+        "WebGPU": {}
+      },
+      "examples": {
+        "CPU": {
+          "GET_ROWS": [
+            "model.input_embed",
+            "node_10",
+            "node_29",
+            "node_81",
+            "node_100",
+            "node_152"
+          ],
+          "RMS_NORM": [
+            "norm-0",
+            "node_40",
+            "node_43",
+            "norm-1",
+            "node_111",
+            "node_114"
+          ],
+          "MUL": [
+            "attn_norm-0",
+            "gate-0",
+            "node_61",
+            "node_65",
+            "attn_post_norm-0",
+            "attn_norm-1"
+          ],
+          "FILL": [
+            "cache_r_l0 (reshaped) (view) (view)",
+            "cache_s_l0 (reshaped) (view) (view)",
+            "cache_r_l1 (reshaped) (view) (view)",
+            "cache_s_l1 (reshaped) (view) (view)",
+            "cache_r_l2 (reshaped) (view) (view)",
+            "cache_s_l2 (reshaped) (view) (view)"
+          ],
+          "CPY": [
+            "cache_r_l0 (reshaped) (view) (copy of  (view))",
+            "cache_r_l0 (view) (copy of node_10 (view))",
+            "cache_r_l0 (view) (copy of conv_input-0 (view))",
+            "cache_s_l0 (reshaped) (view) (copy of  (view))",
+            "cache_s_l0 (view) (copy of node_29 (view))",
+            "cache_s_l0 (view) (copy of new_state-0)"
+          ],
+          "MUL_MAT": [
+            "linear_attn_qkvz-0",
+            "beta_alpha-0",
+            "linear_attn_out-0",
+            "ffn_gate-0",
+            "ffn_up-0",
+            "ffn_out-0"
+          ],
+          "CONCAT": [
+            "conv_input-0",
+            "conv_input-1",
+            "conv_input-2",
+            "conv_input-4",
+            "conv_input-5",
+            "conv_input-6"
+          ],
+          "SSM_CONV": [
+            "conv_output_raw-0",
+            "conv_output_raw-1",
+            "conv_output_raw-2",
+            "conv_output_raw-4",
+            "conv_output_raw-5",
+            "conv_output_raw-6"
+          ],
+          "UNARY": [
+            "conv_output_silu-0",
+            "a_softplus-0",
+            "beta_sigmoid-0",
+            "node_64",
+            "conv_output_silu-1",
+            "a_softplus-1"
+          ],
+          "SCALE": [
+            "q_conv_predelta-0",
+            "k_conv_predelta-0",
+            "q_conv_predelta-1",
+            "k_conv_predelta-1",
+            "q_conv_predelta-2",
+            "k_conv_predelta-2"
+          ],
+          "ADD": [
+            "node_48",
+            "attn_residual-0",
+            "l_out-0",
+            "node_119",
+            "attn_residual-1",
+            "l_out-1"
+          ],
+          "GATED_DELTA_NET": [
+            "node_55",
+            "node_126",
+            "node_197",
+            "node_307",
+            "node_378",
+            "node_449"
+          ],
+          "GLU": [
+            "ffn_swiglu-0",
+            "ffn_swiglu-1",
+            "ffn_swiglu-2",
+            "ffn_swiglu-3",
+            "ffn_swiglu-4",
+            "ffn_swiglu-5"
+          ],
+          "ROPE": [
+            "Qcur-3",
+            "Kcur-3",
+            "Qcur-7",
+            "Kcur-7",
+            "Qcur-11",
+            "Kcur-11"
+          ],
+          "SET_ROWS": [
+            "cache_k_l3 (view)",
+            "cache_v_l3 (view)",
+            "cache_k_l7 (view)",
+            "cache_v_l7 (view)",
+            "cache_k_l11 (view)",
+            "cache_v_l11 (view)"
+          ],
+          "FLASH_ATTN_EXT": [
+            "node_242",
+            "node_494",
+            "node_746",
+            "node_998",
+            "node_1250",
+            "node_1502"
+          ],
+          "CONT": [
+            "gate_reshaped-3",
+            "gate_reshaped-7",
+            "gate_reshaped-11",
+            "gate_reshaped-15",
+            "gate_reshaped-19",
+            "gate_reshaped-23"
+          ],
+          "IM2COL": [
+            "node_0",
+            "node_7"
+          ],
+          "UPSCALE": [
+            "node_23"
+          ],
+          "NORM": [
+            "node_31",
+            "node_51",
+            "node_60",
+            "node_80",
+            "node_89",
+            "node_109"
+          ]
+        },
+        "WebGPU": {}
+      },
+      "commands": {
+        "dispatch": 0,
+        "indirect": 0,
+        "submit": 0
+      },
+      "pipelines": {},
+      "errors": [],
+      "messages": [
+        "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+        "load_tensors: offloading 0 repeating layers to GPU",
+        "load_tensors: offloaded 0/25 layers to GPU",
+        "load_tensors:          CPU model buffer size =   763.78 MiB",
+        "llama_context:        CPU  output buffer size =     0.95 MiB",
+        "llama_kv_cache:        CPU KV buffer size =    96.00 MiB",
+        "llama_memory_recurrent:        CPU RS buffer size =    19.27 MiB",
+        "sched_reserve:        CPU compute buffer size =    32.11 MiB",
+        "mtmd_backends: using CPU backend",
+        "reserve_compute_meta: graph splits = 1, nodes = 388"
+      ]
+    },
+    "raw": "离线测试 24680",
+    "finish": "stop"
+  },
+  "completedAt": "2026-12-29T13:34:58.050Z"
+}

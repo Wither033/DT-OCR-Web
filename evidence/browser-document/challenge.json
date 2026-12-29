@@ -1,0 +1,34 @@
+{
+  "digits": "323874",
+  "response": {
+    "raw": "Code 323874",
+    "finish": "stop",
+    "issue": "",
+    "usage": {
+      "completion_tokens": 9,
+      "prompt_tokens": 85,
+      "total_tokens": 94,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 85,
+      "prompt_ms": 6634.906,
+      "prompt_per_token_ms": 78.05771764705882,
+      "prompt_per_second": 12.811033042517861,
+      "predicted_n": 9,
+      "predicted_ms": 489.73,
+      "predicted_per_token_ms": 61.21625,
+      "predicted_per_second": 16.335531823657934
+    },
+    "elapsedMs": 7180,
+    "input": [
+      520,
+      130
+    ]
+  },
+  "online": false,
+  "matched": true
+}

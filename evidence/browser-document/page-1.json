@@ -1,0 +1,523 @@
+{
+  "schema": "dt-ocr-web/1",
+  "source": "field-notes.pdf",
+  "engine": {
+    "name": "DT OCR 1.0",
+    "architecture": "qwen35",
+    "vision": true,
+    "layers": 24,
+    "vocab": 248320,
+    "context": 8192,
+    "backend": "CPU · WASM",
+    "threads": 4,
+    "llamaCpp": "b13358-08c00f2",
+    "runtime": "wllama 4.1.0",
+    "deviceLog": [
+      "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+      "load_tensors: offloaded 0/25 layers to GPU",
+      "mtmd_backends: using CPU backend"
+    ]
+  },
+  "models": [
+    {
+      "key": "language",
+      "file": "DT-OCR-1.0-Q8_0.gguf",
+      "bytes": 811841472,
+      "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+    },
+    {
+      "key": "vision",
+      "file": "mmproj-DT-OCR-1.0-f16.gguf",
+      "bytes": 204986912,
+      "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+    },
+    {
+      "key": "layout",
+      "file": "PP-DocLayoutV4.onnx",
+      "bytes": 136832715,
+      "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+      "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+      "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+      "remote": "inference.onnx"
+    }
+  ],
+  "layout": "PP-DocLayoutV4 · ONNX Runtime Web / WASM",
+  "coordinates": "pixels, [left, top, right, bottom], origin at upper left after rotation",
+  "pages": [
+    {
+      "number": 1,
+      "width": 1584,
+      "height": 2028,
+      "rotation": 0,
+      "mode": "auto",
+      "warp": [
+        -0.3682708740234375,
+        0.9999876022338867,
+        -0.4703402817249298,
+        0.00045757932821288705,
+        -0.00022186129353940487
+      ],
+      "warning": "",
+      "regions": [
+        {
+          "order": 1,
+          "label": "paragraph_title",
+          "task": "title",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9765220880508423,
+          "box": [
+            141,
+            244,
+            777,
+            333
+          ],
+          "quad": [
+            [
+              141.54722045898438,
+              244.19016845703126
+            ],
+            [
+              776.040048828125,
+              244.30796630859376
+            ],
+            [
+              776.2084448242188,
+              332.26402099609373
+            ],
+            [
+              141.62778686523438,
+              332.1218701171875
+            ]
+          ],
+          "query": 6,
+          "raw": "近岸水质观测记录",
+          "edited": null,
+          "markdown": "# 近岸水质观测记录",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            642,
+            93
+          ],
+          "elapsedMs": 8287,
+          "usage": {
+            "completion_tokens": 6,
+            "prompt_tokens": 109,
+            "total_tokens": 115,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 2,
+          "label": "text",
+          "task": "text",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9769688844680786,
+          "box": [
+            140,
+            413,
+            1399,
+            551
+          ],
+          "quad": [
+            [
+              140.94904541015626,
+              413.68882568359373
+            ],
+            [
+              1398.09009765625,
+              414.07737548828123
+            ],
+            [
+              1398.171884765625,
+              550.7327709960938
+            ],
+            [
+              140.92377685546876,
+              550.4234448242188
+            ]
+          ],
+          "query": 2,
+          "raw": "2026年12月，研究小组在两处观测站完成了42次采样。下表列出了各站的样本数量和平均水温。",
+          "edited": null,
+          "markdown": "2026年12月，研究小组在两处观测站完成了42次采样。下表列出了各站的样本数量和平均水温。",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            1265,
+            142
+          ],
+          "elapsedMs": 19457,
+          "usage": {
+            "completion_tokens": 32,
+            "prompt_tokens": 181,
+            "total_tokens": 213,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 3,
+          "label": "table",
+          "task": "table",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9795846939086914,
+          "box": [
+            148,
+            630,
+            1435,
+            1076
+          ],
+          "quad": [
+            [
+              148.519296875,
+              631.666181640625
+            ],
+            [
+              1433.76978515625,
+              630.7272778320313
+            ],
+            [
+              1434.226328125,
+              1073.917158203125
+            ],
+            [
+              148.736826171875,
+              1075.50529296875
+            ]
+          ],
+          "query": 7,
+          "raw": "<fcel>观测站<fcel>观测结果<lcel><nl><ucel><fcel>样本数<fcel>平均水温(℃)<nl><fcel>北湾<fcel>17<fcel>18.5<nl><fcel>南港<fcel>25<fcel>19.2<nl>",
+          "edited": null,
+          "markdown": "<table>\n  <tr><td rowspan=\"2\">观测站</td><td colspan=\"2\">观测结果</td></tr>\n  <tr><td>样本数</td><td>平均水温(℃)</td></tr>\n  <tr><td>北湾</td><td>17</td><td>18.5</td></tr>\n  <tr><td>南港</td><td>25</td><td>19.2</td></tr>\n</table>",
+          "warning": "",
+          "table": {
+            "rows": 4,
+            "columns": 3,
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "text": "观测站",
+                "rowspan": 2,
+                "colspan": 1
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "text": "观测结果",
+                "rowspan": 1,
+                "colspan": 2
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "text": "样本数",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 1,
+                "column": 2,
+                "text": "平均水温(℃)",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "text": "北湾",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "text": "17",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 2,
+                "column": 2,
+                "text": "18.5",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "text": "南港",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 3,
+                "column": 1,
+                "text": "25",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 3,
+                "column": 2,
+                "text": "19.2",
+                "rowspan": 1,
+                "colspan": 1
+              }
+            ],
+            "html": "<table>\n  <tr><td rowspan=\"2\">观测站</td><td colspan=\"2\">观测结果</td></tr>\n  <tr><td>样本数</td><td>平均水温(℃)</td></tr>\n  <tr><td>北湾</td><td>17</td><td>18.5</td></tr>\n  <tr><td>南港</td><td>25</td><td>19.2</td></tr>\n</table>"
+          },
+          "finish": "stop",
+          "input": [
+            1291,
+            451
+          ],
+          "elapsedMs": 66924,
+          "usage": {
+            "completion_tokens": 74,
+            "prompt_tokens": 584,
+            "total_tokens": 658,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 4,
+          "label": "paragraph_title",
+          "task": "title",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9687150120735168,
+          "box": [
+            141,
+            1163,
+            398,
+            1225
+          ],
+          "quad": [
+            [
+              141.45844482421876,
+              1163.9006787109374
+            ],
+            [
+              397.9019873046875,
+              1163.9289990234374
+            ],
+            [
+              397.87592529296876,
+              1224.8945751953124
+            ],
+            [
+              141.43966125488282,
+              1224.87296875
+            ]
+          ],
+          "query": 1,
+          "raw": "加权平均值",
+          "edited": null,
+          "markdown": "## 加权平均值",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            263,
+            66
+          ],
+          "elapsedMs": 7725,
+          "usage": {
+            "completion_tokens": 3,
+            "prompt_tokens": 101,
+            "total_tokens": 104,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 5,
+          "label": "text",
+          "task": "text",
+          "source": "PP-DocLayoutV4",
+          "score": 0.974606990814209,
+          "box": [
+            140,
+            1267,
+            1033,
+            1325
+          ],
+          "quad": [
+            [
+              140.29203247070313,
+              1267.359296875
+            ],
+            [
+              1032.826181640625,
+              1267.3716259765624
+            ],
+            [
+              1032.84888671875,
+              1324.3534375
+            ],
+            [
+              140.25058959960938,
+              1324.395185546875
+            ]
+          ],
+          "query": 0,
+          "raw": "以各站的样本数为权重，计算全区的平均水温。",
+          "edited": null,
+          "markdown": "以各站的样本数为权重，计算全区的平均水温。",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            899,
+            62
+          ],
+          "elapsedMs": 9590,
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 114,
+            "total_tokens": 128,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 6,
+          "label": "display_formula",
+          "task": "formula",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9744270443916321,
+          "box": [
+            501,
+            1401,
+            1065,
+            1575
+          ],
+          "quad": [
+            [
+              501.31156372070313,
+              1401.78556640625
+            ],
+            [
+              1064.3778173828125,
+              1401.925947265625
+            ],
+            [
+              1064.515146484375,
+              1574.0964794921874
+            ],
+            [
+              501.4036657714844,
+              1574.0271435546874
+            ]
+          ],
+          "query": 3,
+          "raw": "\\[\\bar {T} = \\frac {1 7 T _ {1} + 2 5 T _ {2}}{4 2}\\]",
+          "edited": null,
+          "markdown": "$$\n\\bar {T} = \\frac {1 7 T _ {1} + 2 5 T _ {2}}{4 2}\n$$",
+          "warning": "",
+          "formula": "\\bar {T} = \\frac {1 7 T _ {1} + 2 5 T _ {2}}{4 2}",
+          "finish": "stop",
+          "input": [
+            570,
+            178
+          ],
+          "elapsedMs": 13320,
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 138,
+            "total_tokens": 173,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 7,
+          "label": "footer",
+          "task": "skip",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9775873422622681,
+          "box": [
+            142,
+            1900,
+            551,
+            1943
+          ],
+          "quad": [
+            [
+              142.35689758300782,
+              1900.4082470703124
+            ],
+            [
+              550.6612036132813,
+              1900.417158203125
+            ],
+            [
+              550.65357421875,
+              1942.221357421875
+            ],
+            [
+              142.35996459960938,
+              1942.1318798828124
+            ]
+          ],
+          "query": 4,
+          "raw": null,
+          "edited": null,
+          "markdown": "",
+          "warning": "",
+          "finish": null
+        },
+        {
+          "order": 8,
+          "label": "number",
+          "task": "skip",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9622515439987183,
+          "box": [
+            1388,
+            1902,
+            1433,
+            1942
+          ],
+          "quad": [
+            [
+              1388.05103515625,
+              1902.5857373046874
+            ],
+            [
+              1432.7408544921875,
+              1902.5774365234374
+            ],
+            [
+              1432.7906591796875,
+              1941.1792431640624
+            ],
+            [
+              1388.12671875,
+              1941.0864697265624
+            ]
+          ],
+          "query": 5,
+          "raw": null,
+          "edited": null,
+          "markdown": "",
+          "warning": "",
+          "finish": null
+        }
+      ]
+    }
+  ]
+}

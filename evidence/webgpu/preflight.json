@@ -1,0 +1,136 @@
+{
+  "browser": "159.0.8154.113",
+  "adapters": {
+    "default": {
+      "vendor": "nvidia",
+      "architecture": "lovelace",
+      "device": "",
+      "description": "",
+      "isFallbackAdapter": false,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable",
+        "atomic-vec2u-min-max",
+        "subgroup-size-control",
+        "texture-compression-unaligned",
+        "depth-clip-control",
+        "texture-compression-bc-sliced-3d",
+        "clip-distances",
+        "shader-f16",
+        "timestamp-query",
+        "texture-formats-tier2",
+        "primitive-index",
+        "texture-component-swizzle",
+        "subgroups"
+      ],
+      "maxBufferSize": 2147483648,
+      "maxStorageBufferBindingSize": 2147483644
+    },
+    "high-performance": {
+      "vendor": "nvidia",
+      "architecture": "lovelace",
+      "device": "",
+      "description": "",
+      "isFallbackAdapter": false,
+      "features": [
+        "depth32float-stencil8",
+        "rg11b10ufloat-renderable",
+        "bgra8unorm-storage",
+        "texture-formats-tier1",
+        "texture-compression-bc",
+        "dual-source-blending",
+        "core-features-and-limits",
+        "float32-filterable",
+        "indirect-first-instance",
+        "float32-blendable",
+        "atomic-vec2u-min-max",
+        "subgroup-size-control",
+        "texture-compression-unaligned",
+        "depth-clip-control",
+        "texture-compression-bc-sliced-3d",
+        "shader-f16",
+        "clip-distances",
+        "timestamp-query",
+        "texture-formats-tier2",
+        "primitive-index",
+        "texture-component-swizzle",
+        "subgroups"
+      ],
+      "maxBufferSize": 2147483648,
+      "maxStorageBufferBindingSize": 2147483644
+    }
+  },
+  "devices": [
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "subSysId": 2299400259,
+      "revision": 161,
+      "vendorString": "",
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVendor": "NVIDIA",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "subSysId": 2299400259,
+      "revision": 161,
+      "vendorString": "",
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVendor": "NVIDIA",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "subSysId": 2299400259,
+      "revision": 161,
+      "vendorString": "",
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVendor": "NVIDIA",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "subSysId": 2299400259,
+      "revision": 161,
+      "vendorString": "",
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVendor": "NVIDIA",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "subSysId": 2299400259,
+      "revision": 161,
+      "vendorString": "",
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVendor": "NVIDIA",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "subSysId": 0,
+      "revision": 0,
+      "vendorString": "",
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVendor": "Microsoft",
+      "driverVersion": "10.0.22621.4830"
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1047)",
+  "webgpu": "enabled",
+  "recordedAt": "2026-12-29T13:28:15.383Z"
+}

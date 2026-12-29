@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f7">
+  <meta name="description" content="在浏览器本地识别 PDF 和图片中的文字、表格与公式，导出 Markdown 和结构化数据。">
+  <title>DT-OCR Web · 离线文档识别</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./vendor/math/katex.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <header class="app-header">
+    <button class="brand" id="home" data-idle aria-label="返回首页">
+      <img src="./mark.svg" alt="" width="36" height="36"><span>DT-OCR <b>Web</b></span>
+    </button>
+    <span class="brand-note">离线文档识别</span>
+    <div class="head-tools">
+      <button id="settings" class="quiet" data-idle title="模型与设置"><span class="dot" id="state-dot"></span><span id="engine-state">本地模型</span><i data-i="settings"></i></button>
+      <button id="help" class="icon-btn" aria-label="使用帮助" title="使用帮助"><i data-i="help"></i></button>
+    </div>
+  </header>
+  <main id="home-screen">
+    <section class="intro">
+      <div class="intro-content">
+        <div class="tag"><i data-i="shield"></i>文档始终留在此设备</div>
+        <h1>把扫描页变成<br>可编辑的文档<span>。</span></h1>
+        <p>从 PDF 或图片中提取文字、表格和公式，<br class="wide">按阅读顺序整理成 Markdown。</p>
+        <div id="dropzone">
+          <div class="upload-mark"><i data-i="upload"></i></div>
+          <div><strong>拖入文件，或粘贴截图</strong><small>PDF · PNG · JPG · WebP · BMP · AVIF</small></div>
+          <button class="primary" id="open" data-idle>选择文件<i data-i="right"></i></button>
+        </div>
+        <div class="example-line">
+          <span>试用示例</span>
+          <button data-sample="pdf" data-idle><i data-i="file"></i>双页 PDF</button>
+          <button data-sample="table" data-idle><i data-i="table"></i>表格</button>
+          <button data-sample="formula" data-idle><i data-i="formula"></i>公式</button>
+          <button data-sample="text" data-idle><i data-i="text"></i>中文</button>
+        </div>
+      </div>
+      <div class="illustration" aria-hidden="true">
+        <div class="paper behind"></div>
+        <div class="paper front">
+          <img src="./samples/page-1.png" alt="">
+          <div class="sample-box s-title"><b>标题</b></div>
+          <div class="sample-box s-table"><b>表格</b></div>
+          <div class="sample-box s-formula"><b>公式</b></div>
+        </div>
+        <span class="sample-note">内置样张 · 版面示意</span>
+      </div>
+    </section>
+    <div class="home-foot">
+      <div><i data-i="chip"></i><span><strong>DT-OCR 1.0</strong> · 0.8B &nbsp; / &nbsp; PP-DocLayoutV4</span></div>
+      <button class="link" id="offline-link" data-idle><i data-i="offline"></i><span id="offline-label">保存离线副本 · 1.15 GB</span></button>
+    </div>
+  </main>
+
+  <main id="workspace" hidden>
+    <div class="filebar">
+      <button id="back" class="icon-btn" title="关闭文档" aria-label="关闭文档" data-idle><i data-i="back"></i></button>
+      <div class="file-title"><strong id="filename"></strong><small id="file-meta"></small></div>
+      <button class="outline change" id="replace" data-idle><i data-i="folder"></i>更换文件</button>
+      <div class="run-tools">
+        <select id="scope" aria-label="识别范围" data-idle><option value="all">全部页面</option><option value="one">当前页</option><option value="range">指定页</option></select>
+        <input hidden type="text" id="range" aria-label="指定页码" placeholder="1, 3-5" data-idle>
+        <select id="mode" aria-label="识别模式" data-idle>
+          <option value="auto">自动分区</option><option value="text">单区 · 文字</option><option value="table">单区 · 表格</option><option value="formula">单区 · 公式</option>
+        </select>
+        <button id="run" class="primary" data-idle><i data-i="scan"></i><span>开始识别</span></button>
+      </div>
+    </div>
+    <div class="panels">
+      <section class="panel source" aria-label="原文与选区">
+        <div class="panel-head">
+          <div class="line">
+            <button id="prev" class="icon-btn" data-idle aria-label="上一页" title="上一页"><i data-i="left"></i></button>
+            <input id="page-number" type="number" min="1" step="1" value="1" aria-label="跳转页码" data-idle>
+            <span class="page-total">/ <span id="count">1</span></span>
+            <button id="next" class="icon-btn" data-idle aria-label="下一页" title="下一页"><i data-i="right"></i></button>
+          </div>
+          <div class="line">
+            <button class="icon-btn" id="less" aria-label="缩小" title="缩小"><i data-i="minus"></i></button>
+            <button class="zoom" id="fit" title="切换适合页面或适合宽度">适页</button>
+            <button class="icon-btn" id="more" aria-label="放大" title="放大"><i data-i="plus"></i></button>
+            <span class="divider"></span>
+            <button id="rotate" class="icon-btn" title="顺时针旋转 90°" aria-label="顺时针旋转" data-idle><i data-i="rotate"></i></button>
+            <button id="boxes" class="icon-btn" title="显示或隐藏分区" aria-label="显示或隐藏分区" aria-pressed="true"><i data-i="layers"></i></button>
+          </div>
+        </div>
+        <div class="viewer" id="viewer">
+          <div class="sheet" id="sheet"><div class="overlays" id="overlays"></div></div>
+        </div>
+        <div class="tools">
+          <button class="quiet" id="detect" data-idle title="重新分析当前页的版面"><i data-i="layout"></i>分析版面</button>
+          <span class="divider"></span>
+          <button class="quiet" id="draw" data-idle aria-pressed="false"><i data-i="crop"></i>手动框选</button>
+          <select id="draw-type" data-idle aria-label="手动区域类型"><option value="text">文字</option><option value="table">表格</option><option value="formula">公式</option><option value="title">标题</option><option value="image">插图</option></select>
+          <span class="muted" id="region-count"></span>
+        </div>
+      </section>
+
+      <section class="panel output" aria-label="识别结果与导出">
+        <div class="panel-head">
+          <nav id="tabs" aria-label="结果视图">
+            <button data-tab="blocks" aria-pressed="true">分区校对</button>
+            <button data-tab="markdown" aria-pressed="false">Markdown</button>
+            <button data-tab="json" aria-pressed="false">JSON</button>
+          </nav>
+          <button class="icon-btn" id="copy" aria-label="复制文本" title="复制文本"><i data-i="copy"></i></button>
+        </div>
+        <div class="results" id="results" tabindex="0">
+          <div id="empty" class="empty">
+            <div class="empty-illustration"><i data-i="file"></i><i data-i="scan"></i></div>
+            <h2>在这里校对识别结果</h2>
+            <p>直接开始识别，或先分析版面，<br>调整每个区域的类型与顺序。</p>
+            <button id="preflight" class="outline" data-idle>先查看分区</button>
+          </div>
+          <div id="notice" hidden></div><div id="blocks"></div>
+          <pre id="source-text" hidden></pre>
+        </div>
+        <div class="tools export-tools">
+          <span class="muted" id="summary">尚无结果</span>
+          <select id="format" aria-label="导出类型"><option value="zip">完整包 ZIP</option><option value="md">Markdown</option><option value="json">JSON</option><option value="csv">本页表格 CSV</option><option value="tex">公式 LaTeX</option></select>
+          <button class="outline" id="export" data-idle><i data-i="download"></i>导出</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div id="progress" hidden class="progress">
+    <div class="status"><span class="spinner"></span><div><strong id="stage"></strong><small id="detail"></small></div></div>
+    <progress id="meter" max="1"></progress>
+    <button id="cancel" class="outline">停止</button>
+  </div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="dropmask" hidden>松开即可打开文件</div>
+  <input type="file" id="file" hidden accept=".pdf,.jpeg,.jpg,.png,.webp,.bmp,.avif">
+  <dialog id="options">
+    <form method="dialog" class="dialog-head"><h2>模型与设置</h2><button aria-label="关闭" class="icon-btn"><i data-i="close"></i></button></form>
+    <div class="dialog-body">
+      <div class="model-info"><i data-i="chip"></i><div><strong>DT-OCR 1.0 · 0.8B</strong><small>语言 Q8_0 + 视觉 F16 · 约 1.02 GB</small><small>PP-DocLayoutV4 · ONNX · 137 MB</small></div></div>
+      <div class="setting"><label for="backend">推理设备</label><select id="backend"><option value="cpu">CPU · WASM</option><option value="webgpu">WebGPU · 硬件加速</option></select></div>
+      <div class="setting"><label for="threads">CPU 线程</label><select id="threads"><option>1</option><option>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select></div>
+      <p class="hint" id="backend-tip">默认使用 CPU。加载后如需更改，请先释放模型。</p>
+      <section class="device-report" id="device-report" aria-label="当前模型设备" hidden>
+        <header><i data-i="chip"></i><strong id="device-name"></strong></header>
+        <dl>
+          <dt>语言模型</dt><dd id="language-device"></dd>
+          <dt>视觉编码</dt><dd id="vision-device"></dd>
+          <dt>版面分析</dt><dd>CPU · WASM</dd>
+        </dl>
+        <p class="hint" id="device-warning" hidden></p>
+        <details id="native-log"><summary>查看加载日志</summary><pre id="device-log"></pre></details>
+      </section>
+      <button type="button" class="quiet cpu-switch" id="use-cpu" data-idle hidden>改用 CPU</button>
+      <label class="check"><input type="checkbox" id="margins">识别页眉、页脚和页码</label>
+      <p class="hint">适用于下一次自动分区。已分析的区域可单独修改。</p>
+      <label class="check"><input type="checkbox" id="auto-cache" checked>首次识别时保存离线副本</label>
+      <p class="hint" id="cache-note"></p>
+      <div class="action-row">
+        <button id="cache" class="outline" data-idle>保存离线副本</button>
+        <button id="unload" class="quiet" data-idle>释放模型</button>
+        <button id="load" class="primary" data-idle>加载模型</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="manual">
+    <form method="dialog" class="dialog-head"><h2>使用帮助</h2><button class="icon-btn" aria-label="关闭"><i data-i="close"></i></button></form>
+    <div class="dialog-body help-body">
+      <h3>如何识别整份文档</h3>
+      <p>拖入 PDF 或图片，选择自动分区并开始识别。多页文档可输入 1, 3-5 这样的页码范围。默认跳过页眉、页脚和页码。</p>
+      <h3>如何只识别一块内容</h3>
+      <p>选择手动框选，设置文字、表格或公式，在原图拖出矩形。单区模式适合已经裁好的整张图片。手动区域按绘制顺序排列。点选后可拖动区域或四角调整边界。</p>
+      <h3>校对与导出</h3>
+      <p>点选原文中的框可定位结果。每块都可以改变类型、重新识别、调整次序或编辑原文。表格可直接逐格修改，或切换到 OTSL 源码。公式使用 LaTeX。完整包包含 Markdown、结构化 JSON、表格、公式和插图。</p>
+      <h3>选择推理设备</h3>
+      <p>在右上角选择 CPU 或 WebGPU。模型加载后可查看实际卸载层数、视觉编码后端和加载日志。遇到显存不足或设备错误时，点“改用 CPU”再继续识别。版面分析始终使用 CPU。</p>
+      <h3>离线与隐私</h3>
+      <p>模型在浏览器中运行。离线副本只保存程序和权重，浏览器可能因空间不足而清理它们。文档和结果仅在当前页面内存中，刷新或关闭前请导出。</p>
+      <p class="hint">DT-OCR Web 0.2.0 · 独立移植。识别结果可能有误，金额、编号与公式请核对原图。许可证和转换来源见发行包中的 NOTICE。</p>
+    </div>
+  </dialog>
+  <noscript>需要支持 JavaScript 和 WebAssembly 的浏览器。</noscript>
+</body>
+</html>

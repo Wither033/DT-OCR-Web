@@ -1,0 +1,36 @@
+{
+  "name": "dt-ocr-web",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Offline browser inference for DT-OCR 1.0 and PP-DocLayoutV4, with PDF, Markdown, table and LaTeX export.",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "app": "node tools/launch.mjs",
+    "build": "node tools/vendor.mjs && node tools/index-offline.mjs",
+    "models:verify": "node tools/models.mjs verify",
+    "models:convert": "node tools/models.mjs convert",
+    "models:public": "node tools/models.mjs public",
+    "test": "node --test tests/core.test.mjs tests/backend.test.mjs",
+    "test:document": "node tests/browser-document.mjs",
+    "test:ui": "node tests/ui.mjs",
+    "test:launcher": "node tools/launch.mjs --headless-check",
+    "release": "node tools/index-offline.mjs && node tools/node-runtime.mjs && node tools/pack.mjs",
+    "test:offline": "node tests/browser-document.mjs && node tests/cold-start.mjs",
+    "app:gpu": "node tools/launch.mjs --webgpu",
+    "test:gpu": "node tests/gpu-cache.mjs && node tests/gpu-cpu-control.mjs && node tests/gpu-ocr.mjs && node tests/gpu-ui.mjs"
+  },
+  "dependencies": {
+    "@wllama/wllama": "4.1.0",
+    "fflate": "0.8.4",
+    "hash-wasm": "4.13.0",
+    "katex": "0.19.4",
+    "onnxruntime-web": "1.31.1",
+    "pdfjs-dist": "6.5.438",
+    "playwright-core": "1.66.1"
+  }
+}

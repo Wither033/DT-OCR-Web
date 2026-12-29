@@ -1,0 +1,130 @@
+{
+  "installed": [
+    {
+      "key": "language",
+      "file": "DT-OCR-1.0-Q8_0.gguf",
+      "bytes": 811841472,
+      "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+    },
+    {
+      "key": "vision",
+      "file": "mmproj-DT-OCR-1.0-f16.gguf",
+      "bytes": 204986912,
+      "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+    }
+  ],
+  "comparison": [
+    {
+      "key": "language",
+      "file": "DT-OCR-1.0-Q8_0.gguf",
+      "bytes": 811847168,
+      "sha256": "eab5a4d9fc27de2f32ab959036f3b4a05a018f73ccf57adb3841f164b993509e",
+      "repo": "bartowski/DT-OCR-1.0-GGUF",
+      "revision": "1edc6347ced89a5f206839968eb4551a5da706c8"
+    },
+    {
+      "key": "vision",
+      "file": "mmproj-DT-OCR-1.0-f16.gguf",
+      "bytes": 204986912,
+      "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+      "repo": "bartowski/DT-OCR-1.0-GGUF",
+      "revision": "1edc6347ced89a5f206839968eb4551a5da706c8"
+    }
+  ],
+  "checkpoint": {
+    "sha256": "caa371ff658ce09bd7c40487f89d96ddf8ede6cf62b3c45f612cfa27be8d46e0",
+    "tensor_count": 473,
+    "mtp_keys": []
+  },
+  "language": {
+    "tensors": {
+      "Q8_0": 151,
+      "F32": 133
+    },
+    "nonfinite_scalars_or_scales": 0,
+    "q8_blocks": 23496704,
+    "zero_q8_scales": 448,
+    "equal_tensors": {
+      "Q8_0": 151,
+      "F32": 126
+    },
+    "changes": [
+      {
+        "tensor": "blk.0.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 1.4901161193847656e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.1.ssm_a",
+        "type": "F32",
+        "different_values": 2,
+        "max_abs_delta": 2.9802322387695312e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.16.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 1.4901161193847656e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.18.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 2.9802322387695312e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.2.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 2.9802322387695312e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.21.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 1.4901161193847656e-08,
+        "values": 16
+      },
+      {
+        "tensor": "blk.8.ssm_a",
+        "type": "F32",
+        "different_values": 1,
+        "max_abs_delta": 1.4901161193847656e-08,
+        "values": 16
+      }
+    ],
+    "other_metadata_keys": [
+      "quantize.imatrix.chunks_count",
+      "quantize.imatrix.dataset",
+      "quantize.imatrix.entries_count",
+      "quantize.imatrix.file"
+    ]
+  },
+  "vision": {
+    "tensors": {
+      "F32": 102,
+      "F16": 52
+    },
+    "nonfinite_scalars_or_scales": 0,
+    "q8_blocks": 0,
+    "zero_q8_scales": 0,
+    "equal_tensors": {
+      "F32": 102,
+      "F16": 52
+    },
+    "changes": [],
+    "other_metadata_keys": []
+  }
+}

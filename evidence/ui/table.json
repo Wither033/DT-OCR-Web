@@ -1,0 +1,163 @@
+{
+  "schema": "dt-ocr-web/1",
+  "source": "table.png",
+  "engine": {
+    "name": "DT OCR 1.0",
+    "architecture": "qwen35",
+    "vision": true,
+    "layers": 24,
+    "vocab": 248320,
+    "context": 8192,
+    "backend": "CPU · WASM",
+    "threads": 4,
+    "llamaCpp": "b13358-08c00f2",
+    "runtime": "wllama 4.1.0",
+    "deviceLog": [
+      "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+      "load_tensors: offloaded 0/25 layers to GPU",
+      "mtmd_backends: using CPU backend"
+    ]
+  },
+  "models": [
+    {
+      "key": "language",
+      "file": "DT-OCR-1.0-Q8_0.gguf",
+      "bytes": 811841472,
+      "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+    },
+    {
+      "key": "vision",
+      "file": "mmproj-DT-OCR-1.0-f16.gguf",
+      "bytes": 204986912,
+      "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+    },
+    {
+      "key": "layout",
+      "file": "PP-DocLayoutV4.onnx",
+      "bytes": 136832715,
+      "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+      "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+      "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+      "remote": "inference.onnx"
+    }
+  ],
+  "layout": "PP-DocLayoutV4 · ONNX Runtime Web / WASM",
+  "coordinates": "pixels, [left, top, right, bottom], origin at upper left after rotation",
+  "pages": [
+    {
+      "number": 1,
+      "width": 420,
+      "height": 210,
+      "rotation": 0,
+      "mode": "table",
+      "warp": null,
+      "warning": "",
+      "regions": [
+        {
+          "order": 1,
+          "label": "region",
+          "task": "table",
+          "source": "full-region",
+          "score": null,
+          "box": [
+            0,
+            0,
+            420,
+            210
+          ],
+          "quad": [
+            [
+              0,
+              0
+            ],
+            [
+              420,
+              0
+            ],
+            [
+              420,
+              210
+            ],
+            [
+              0,
+              210
+            ]
+          ],
+          "raw": "<fcel>Item<fcel>Qty<nl><fcel>Tea<fcel>12<nl><fcel>Rice<fcel>7<nl>",
+          "edited": null,
+          "markdown": "<table>\n  <tr><td>Item</td><td>Qty</td></tr>\n  <tr><td>Tea</td><td>12</td></tr>\n  <tr><td>Rice</td><td>7</td></tr>\n</table>",
+          "warning": "",
+          "table": {
+            "rows": 3,
+            "columns": 2,
+            "cells": [
+              {
+                "row": 0,
+                "column": 0,
+                "text": "Item",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 0,
+                "column": 1,
+                "text": "Qty",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "text": "Tea",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 1,
+                "column": 1,
+                "text": "12",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "text": "Rice",
+                "rowspan": 1,
+                "colspan": 1
+              },
+              {
+                "row": 2,
+                "column": 1,
+                "text": "7",
+                "rowspan": 1,
+                "colspan": 1
+              }
+            ],
+            "html": "<table>\n  <tr><td>Item</td><td>Qty</td></tr>\n  <tr><td>Tea</td><td>12</td></tr>\n  <tr><td>Rice</td><td>7</td></tr>\n</table>"
+          },
+          "finish": "stop",
+          "input": [
+            420,
+            210
+          ],
+          "elapsedMs": 32443,
+          "usage": {
+            "completion_tokens": 36,
+            "prompt_tokens": 115,
+            "total_tokens": 151,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

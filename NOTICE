@@ -1,0 +1,72 @@
+DT-OCR Web 0.2.0
+Independent browser port, 2026. This project is maintained independently of
+the upstream model authors. Names and trademarks belong to their owners.
+
+Original web application, interaction design, integration code, developer
+tools and synthetic test materials are provided under Apache License 2.0.
+The full text is in LICENSE. Upstream components retain their licenses.
+
+Recognition model and reference pipeline
+----------------------------------------
+DT-OCR-1.0 by Ant Digital Technologies, published by inclusionAI
+https://huggingface.co/inclusionAI/DT-OCR-1.0
+https://github.com/ant-research/DT-OCR
+Apache License 2.0, see licenses/DT-OCR-1.0.txt.
+Upstream source disclaimer in licenses/DT-OCR-LEGAL.md applies to
+comments in the upstream repository at 97f18cf764cf7c3f6322f330a3ba43e46e4d4b61.
+The model is fine-tuned from Qwen3.5. The Windows package contains a local
+conversion of checkpoint 5013ff115d34528a2b99fe664cc7c03041f9bb15.
+Changes include Q8_0 language quantization and a separate F16 vision GGUF.
+The source checkpoint and a Python environment are excluded from the ZIP.
+The task prompts follow the upstream instructions. Cropping, OTSL decoding
+and document assembly were adapted to an editable browser workflow.
+docs/processor_config.json is copied from the pinned checkpoint.
+
+An optional installer uses bartowski's independent DT-OCR-1.0 GGUF build
+https://huggingface.co/bartowski/DT-OCR-1.0-GGUF
+See tools/public-models.json. That language file is excluded from the
+official-checkpoint build distributed here.
+
+Layout model and preprocessing
+------------------------------
+PP-DocLayoutV4 ONNX by PaddlePaddle
+https://huggingface.co/PaddlePaddle/PP-DocLayoutV4_onnx
+The original inference.onnx is redistributed unmodified under the filename
+PP-DocLayoutV4.onnx. The accompanying configuration is in
+docs/PP-DocLayoutV4.yml. See licenses/PP-DocLayoutV4.txt (Apache 2.0).
+The browser layout decoder and per-region geometric correction adapt
+PaddleX and the PP-DocLayoutV4 reference to JavaScript typed arrays.
+PaddleX, Copyright (c) 2024 PaddlePaddle Authors. All Rights Reserved.
+https://github.com/PaddlePaddle/PaddleX
+https://github.com/omnidocai/PP-DocLayoutV4
+Apache License 2.0, see licenses/PaddleX.txt and
+licenses/OmniDoc-PP-DocLayoutV4.txt.
+
+Bundled software
+----------------
+wllama 4.1.0 by Xuan Son NGUYEN, MIT, licenses/wllama.txt
+https://github.com/ngxson/wllama
+llama.cpp b13358 (08c00f2), the ggml authors, MIT, licenses/llama.cpp.txt
+https://github.com/ggml-org/llama.cpp
+ONNX Runtime Web 1.31.1, Microsoft Corporation, MIT, licenses/ort.txt
+and licenses/ort-third-party.txt
+https://github.com/microsoft/onnxruntime
+PDF.js 6.5.438, Mozilla and contributors, Apache 2.0, licenses/pdfjs.txt
+https://github.com/mozilla/pdf.js
+Font, CMap, ICC profile and codec notices accompany their resources in
+web/vendor/pdf/{standard_fonts,cmaps,iccs,wasm}/LICENSE*.
+KaTeX 0.19.4, Khan Academy and contributors, MIT, licenses/KaTeX.txt
+https://github.com/KaTeX/KaTeX
+KaTeX fonts by Design Science, Inc. and Khan Academy, SIL OFL 1.1,
+licenses/KaTeX-fonts-OFL.txt
+fflate 0.8.4 by Arjun Barrett, MIT, licenses/fflate.txt
+https://github.com/101arrowz/fflate
+hash-wasm 4.13.0 by Dani Biro and contributors, licenses/hash-wasm.txt
+https://github.com/Daninet/hash-wasm
+Node.js 24.14.0 win-x64 includes its third-party notices in licenses/node.txt.
+https://nodejs.org/dist/v24.14.0/
+
+The source ZIP contains the application sources, release and conversion
+tools, license texts, test pages and recorded examples. The Windows ZIP
+also includes the three models, browser dependencies and Node.js. The
+system browser is supplied separately by the user.

@@ -1,0 +1,496 @@
+{
+  "schema": "dt-ocr-web/1",
+  "source": "field-notes.pdf",
+  "engine": {
+    "name": "DT OCR 1.0",
+    "architecture": "qwen35",
+    "vision": true,
+    "layers": 24,
+    "vocab": 248320,
+    "context": 8192,
+    "backend": "CPU · WASM",
+    "threads": 4,
+    "llamaCpp": "b13358-08c00f2",
+    "runtime": "wllama 4.1.0",
+    "deviceLog": [
+      "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+      "load_tensors: offloaded 0/25 layers to GPU",
+      "mtmd_backends: using CPU backend"
+    ]
+  },
+  "models": [
+    {
+      "key": "language",
+      "file": "DT-OCR-1.0-Q8_0.gguf",
+      "bytes": 811841472,
+      "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+    },
+    {
+      "key": "vision",
+      "file": "mmproj-DT-OCR-1.0-f16.gguf",
+      "bytes": 204986912,
+      "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+      "repo": "inclusionAI/DT-OCR-1.0",
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+    },
+    {
+      "key": "layout",
+      "file": "PP-DocLayoutV4.onnx",
+      "bytes": 136832715,
+      "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+      "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+      "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+      "remote": "inference.onnx"
+    }
+  ],
+  "layout": "PP-DocLayoutV4 · ONNX Runtime Web / WASM",
+  "coordinates": "pixels, [left, top, right, bottom], origin at upper left after rotation",
+  "pages": [
+    {
+      "number": 2,
+      "width": 1584,
+      "height": 2028,
+      "rotation": 0,
+      "mode": "auto",
+      "warp": [
+        -0.023956298828125,
+        0.9999877214431763,
+        0.39890584349632263,
+        -0.0028521320782601833,
+        -0.005496673285961151
+      ],
+      "warning": "",
+      "regions": [
+        {
+          "order": 1,
+          "label": "paragraph_title",
+          "task": "title",
+          "source": "PP-DocLayoutV4",
+          "score": 0.965253472328186,
+          "box": [
+            141,
+            250,
+            962,
+            334
+          ],
+          "quad": [
+            [
+              141.8839208984375,
+              250.73150451660158
+            ],
+            [
+              961.3292333984375,
+              250.6748181152344
+            ],
+            [
+              961.4420263671875,
+              333.3625927734375
+            ],
+            [
+              141.87046264648438,
+              333.50547607421873
+            ]
+          ],
+          "query": 8,
+          "raw": "Coastal Water Survey",
+          "edited": null,
+          "markdown": "# Coastal Water Survey",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            827,
+            88
+          ],
+          "elapsedMs": 8347,
+          "usage": {
+            "completion_tokens": 6,
+            "prompt_tokens": 99,
+            "total_tokens": 105,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 2,
+          "label": "text",
+          "task": "text",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9853155612945557,
+          "box": [
+            139,
+            417,
+            1392,
+            552
+          ],
+          "quad": [
+            [
+              140.05683349609376,
+              417.54566772460936
+            ],
+            [
+              1391.5612890625,
+              417.7723828125
+            ],
+            [
+              1391.4349462890625,
+              551.5115795898438
+            ],
+            [
+              139.886484375,
+              551.4292431640625
+            ]
+          ],
+          "query": 5,
+          "raw": "The field team collected 42 samples at two stations in December. North Bay supplied 17 samples and South Harbor supplied 25.",
+          "edited": null,
+          "markdown": "The field team collected 42 samples at two stations in December. North Bay supplied 17 samples and South Harbor supplied 25.",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            1259,
+            139
+          ],
+          "elapsedMs": 15910,
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 177,
+            "total_tokens": 207,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 3,
+          "label": "paragraph_title",
+          "task": "title",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9518781900405884,
+          "box": [
+            140,
+            637,
+            631,
+            695
+          ],
+          "quad": [
+            [
+              140.08344482421876,
+              637.8225537109375
+            ],
+            [
+              630.2487280273438,
+              637.8867626953125
+            ],
+            [
+              630.3245947265625,
+              694.8107739257813
+            ],
+            [
+              140.12555908203126,
+              694.8007641601563
+            ]
+          ],
+          "query": 3,
+          "raw": "Sampling procedure",
+          "edited": null,
+          "markdown": "## Sampling procedure",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            497,
+            62
+          ],
+          "elapsedMs": 7044,
+          "usage": {
+            "completion_tokens": 3,
+            "prompt_tokens": 90,
+            "total_tokens": 93,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 4,
+          "label": "text",
+          "task": "text",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9870049953460693,
+          "box": [
+            138,
+            740,
+            1378,
+            873
+          ],
+          "quad": [
+            [
+              138.7999365234375,
+              740.9792309570313
+            ],
+            [
+              1377.3835546875,
+              740.743818359375
+            ],
+            [
+              1377.24537109375,
+              872.4129467773438
+            ],
+            [
+              138.6292822265625,
+              872.7266064453125
+            ]
+          ],
+          "query": 0,
+          "raw": "At each location, the team rinsed the bottle twice before taking a sample. The labels include the station code, date and time.",
+          "edited": null,
+          "markdown": "At each location, the team rinsed the bottle twice before taking a sample. The labels include the station code, date and time.",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            1246,
+            137
+          ],
+          "elapsedMs": 19122,
+          "usage": {
+            "completion_tokens": 28,
+            "prompt_tokens": 177,
+            "total_tokens": 205,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 5,
+          "label": "paragraph_title",
+          "task": "title",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9671726822853088,
+          "box": [
+            141,
+            961,
+            663,
+            1015
+          ],
+          "quad": [
+            [
+              141.48362182617188,
+              961.0505810546875
+            ],
+            [
+              662.8780004882813,
+              961.081953125
+            ],
+            [
+              662.9315283203125,
+              1014.5872021484375
+            ],
+            [
+              141.54865478515626,
+              1014.5710278320313
+            ]
+          ],
+          "query": 7,
+          "raw": "Variation across sites",
+          "edited": null,
+          "markdown": "## Variation across sites",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            528,
+            58
+          ],
+          "elapsedMs": 8405,
+          "usage": {
+            "completion_tokens": 5,
+            "prompt_tokens": 96,
+            "total_tokens": 101,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 6,
+          "label": "text",
+          "task": "text",
+          "source": "PP-DocLayoutV4",
+          "score": 0.98643559217453,
+          "box": [
+            140,
+            1062,
+            1281,
+            1194
+          ],
+          "quad": [
+            [
+              140.456064453125,
+              1062.831708984375
+            ],
+            [
+              1280.235849609375,
+              1062.9536572265624
+            ],
+            [
+              1280.183603515625,
+              1193.7014599609374
+            ],
+            [
+              140.36945556640626,
+              1193.6648388671874
+            ]
+          ],
+          "query": 4,
+          "raw": "The following expression describes the spread of individual measurements around their mean.",
+          "edited": null,
+          "markdown": "The following expression describes the spread of individual measurements around their mean.",
+          "warning": "",
+          "finish": "stop",
+          "input": [
+            1147,
+            136
+          ],
+          "elapsedMs": 16485,
+          "usage": {
+            "completion_tokens": 14,
+            "prompt_tokens": 165,
+            "total_tokens": 179,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 7,
+          "label": "display_formula",
+          "task": "formula",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9789080619812012,
+          "box": [
+            404,
+            1283,
+            1175,
+            1500
+          ],
+          "quad": [
+            [
+              404.419443359375,
+              1283.4939404296874
+            ],
+            [
+              1174.03638671875,
+              1284.3037548828124
+            ],
+            [
+              1174.2030126953125,
+              1499.5654736328124
+            ],
+            [
+              404.543466796875,
+              1498.579755859375
+            ]
+          ],
+          "query": 1,
+          "raw": "\\[s ^ { 2 } = \\frac { 1 } { n - 1 } \\sum _ { i = 1 } ^ { n } ( x _ { i } - \\bar { x } ) ^ { 2 }\\]",
+          "edited": null,
+          "markdown": "$$\ns ^ { 2 } = \\frac { 1 } { n - 1 } \\sum _ { i = 1 } ^ { n } ( x _ { i } - \\bar { x } ) ^ { 2 }\n$$",
+          "warning": "",
+          "formula": "s ^ { 2 } = \\frac { 1 } { n - 1 } \\sum _ { i = 1 } ^ { n } ( x _ { i } - \\bar { x } ) ^ { 2 }",
+          "finish": "stop",
+          "input": [
+            777,
+            221
+          ],
+          "elapsedMs": 20885,
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 198,
+            "total_tokens": 251,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          }
+        },
+        {
+          "order": 8,
+          "label": "footer",
+          "task": "skip",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9768573045730591,
+          "box": [
+            142,
+            1900,
+            551,
+            1942
+          ],
+          "quad": [
+            [
+              142.7173406982422,
+              1900.9917431640624
+            ],
+            [
+              550.5209448242188,
+              1901.0048046875
+            ],
+            [
+              550.5116064453125,
+              1941.933515625
+            ],
+            [
+              142.71993469238282,
+              1941.8489208984374
+            ]
+          ],
+          "query": 6,
+          "raw": null,
+          "edited": null,
+          "markdown": "",
+          "warning": "",
+          "finish": null
+        },
+        {
+          "order": 9,
+          "label": "number",
+          "task": "skip",
+          "source": "PP-DocLayoutV4",
+          "score": 0.9598238468170166,
+          "box": [
+            1388,
+            1903,
+            1436,
+            1942
+          ],
+          "quad": [
+            [
+              1388.14283203125,
+              1903.825849609375
+            ],
+            [
+              1435.6868994140625,
+              1903.75919921875
+            ],
+            [
+              1435.7526953125,
+              1941.1377392578124
+            ],
+            [
+              1388.2122900390625,
+              1941.0940380859374
+            ]
+          ],
+          "query": 2,
+          "raw": null,
+          "edited": null,
+          "markdown": "",
+          "warning": "",
+          "finish": null
+        }
+      ]
+    }
+  ]
+}

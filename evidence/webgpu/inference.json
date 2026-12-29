@@ -1,0 +1,1084 @@
+{
+  "before": {
+    "name": "NVIDIA GeForce RTX 4060 Ti",
+    "pciDevice": "0x280310DE",
+    "driver": "610.47",
+    "gpuPercent": 43,
+    "usedMiB": 1883,
+    "freeMiB": 6067,
+    "totalMiB": 8188,
+    "at": "2026-12-29T13:34:58.785Z"
+  },
+  "browser": "159.0.8154.113",
+  "devices": [
+    {
+      "vendorId": 4318,
+      "deviceId": 10243,
+      "deviceString": "NVIDIA GeForce RTX 4060 Ti",
+      "driverVersion": "32.0.16.1047"
+    },
+    {
+      "vendorId": 5140,
+      "deviceId": 140,
+      "deviceString": "Microsoft Basic Render Driver",
+      "driverVersion": "10.0.22621.4830"
+    }
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Ti (0x00002803) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1047)",
+  "status": "enabled",
+  "adapter": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "",
+    "description": "",
+    "isFallbackAdapter": false,
+    "shaderF16": true,
+    "subgroups": true,
+    "maxBufferSize": 2147483648,
+    "maxStorageBufferBindingSize": 2147483644,
+    "online": false,
+    "isolated": true,
+    "serviceWorker": true
+  },
+  "staticServerClosedBeforeNavigation": true,
+  "foreign": [],
+  "errors": [],
+  "wasmSha256": "4479bbad00e1d88b434c846313ceac3e47b4fb96107e691546e78ea3d99f62f5",
+  "cases": [
+    {
+      "file": "chinese.png",
+      "task": "text",
+      "raw": "离线测试 24680",
+      "finish": "stop",
+      "input": [
+        544,
+        128
+      ],
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 89,
+        "total_tokens": 98,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "during": {
+        "commands": {
+          "dispatch": 9544,
+          "submit": 165
+        },
+        "backendGraphCalls": {
+          "WebGPU": 13,
+          "CPU": 0
+        },
+        "nodes": {
+          "WebGPU": {
+            "GET_ROWS": 479,
+            "RMS_NORM": 1380,
+            "MUL": 1477,
+            "FILL": 432,
+            "CPY": 1320,
+            "MUL_MAT": 1864,
+            "CONCAT": 216,
+            "SSM_CONV": 216,
+            "UNARY": 949,
+            "SCALE": 432,
+            "ADD": 894,
+            "GATED_DELTA_NET": 216,
+            "GLU": 288,
+            "ROPE": 168,
+            "SET_ROWS": 144,
+            "FLASH_ATTN_EXT": 84,
+            "CONT": 79,
+            "IM2COL": 2,
+            "UPSCALE": 1,
+            "NORM": 25
+          },
+          "CPU": {}
+        },
+        "gpuPipelines": {
+          "get_rows_q8_0": 11,
+          "RMS_NORM_MUL_wg1024": 586,
+          "FILL_f32_inplace": 36,
+          "get_rows_f32_vec": 63,
+          "cpy_f32_f32": 547,
+          "quantize_q8_q8_0_sg_reduce": 1359,
+          "mul_mat_vec_q8_0_f32_sg_reduce": 1359,
+          "concat_f32": 216,
+          "ssm_conv_f32_vec4": 216,
+          "SILU_f32_inplace": 216,
+          "rms_norm_src_f32_dst_f32": 432,
+          "scale_inplace": 432,
+          "ADD_f32": 216,
+          "SOFTPLUS_f32_inplace": 216,
+          "MUL_f32_inplace": 526,
+          "SIGMOID_f32": 216,
+          "gated_delta_net_f32": 216,
+          "RMS_NORM_MUL_inplace_wg1024": 219,
+          "SILU_f32": 216,
+          "ADD_f32_inplace": 672,
+          "glu_swiglu_f32_split": 285,
+          "rope_f32_inplace": 144,
+          "set_rows_dstf16_vec4_i64idx": 144,
+          "flash_attn_vec_blk_kvt32_wg1024": 66,
+          "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 66,
+          "flash_attn_vec_reduce_dstf32_hsv256_wg128": 66,
+          "SIGMOID_f32_inplace": 69,
+          "mul_mat_reg_tile_q8_0_f32": 438,
+          "RMS_NORM_MUL_inplace_wg128": 78,
+          "RMS_NORM_MUL_wg128": 59,
+          "im2col": 2,
+          "mul_mat_reg_tile_f16_f16_vectorized": 2,
+          "upscale_src_f32_dst_f32_bilinear": 1,
+          "norm_src_f32_dst_f32": 25,
+          "mul_mat_reg_tile_f16_f32_vectorized": 50,
+          "rope_f32": 24,
+          "cpy_f32_f16": 24,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_hsqk64_hsv64_tile_sg32_32": 12,
+          "GELU_f32_inplace": 13,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_mask_hsqk256_hsv256_tile_sg32_32": 6
+        }
+      },
+      "gpuState": {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "pciDevice": "0x280310DE",
+        "driver": "610.47",
+        "gpuPercent": 23,
+        "usedMiB": 3099,
+        "freeMiB": 4851,
+        "totalMiB": 8188,
+        "at": "2026-12-29T13:35:07.991Z"
+      }
+    },
+    {
+      "file": "formula.png",
+      "task": "formula",
+      "raw": "\\[x ^ { 2 } + y ^ { 2 } = z ^ { 2 }\\]",
+      "finish": "stop",
+      "input": [
+        544,
+        128
+      ],
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 98,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "during": {
+        "commands": {
+          "dispatch": 20802,
+          "submit": 362
+        },
+        "backendGraphCalls": {
+          "WebGPU": 27,
+          "CPU": 0
+        },
+        "nodes": {
+          "WebGPU": {
+            "GET_ROWS": 1039,
+            "RMS_NORM": 2990,
+            "MUL": 3171,
+            "FILL": 936,
+            "CPY": 2832,
+            "MUL_MAT": 3978,
+            "CONCAT": 468,
+            "SSM_CONV": 468,
+            "UNARY": 2041,
+            "SCALE": 936,
+            "ADD": 1818,
+            "GATED_DELTA_NET": 468,
+            "GLU": 624,
+            "ROPE": 336,
+            "SET_ROWS": 312,
+            "FLASH_ATTN_EXT": 168,
+            "CONT": 163,
+            "IM2COL": 2,
+            "UPSCALE": 1,
+            "NORM": 25
+          },
+          "CPU": {}
+        },
+        "gpuPipelines": {
+          "get_rows_q8_0": 25,
+          "RMS_NORM_MUL_wg1024": 1342,
+          "FILL_f32_inplace": 36,
+          "get_rows_f32_vec": 105,
+          "cpy_f32_f32": 1135,
+          "quantize_q8_q8_0_sg_reduce": 3473,
+          "mul_mat_vec_q8_0_f32_sg_reduce": 3473,
+          "concat_f32": 468,
+          "ssm_conv_f32_vec4": 468,
+          "SILU_f32_inplace": 468,
+          "rms_norm_src_f32_dst_f32": 936,
+          "scale_inplace": 936,
+          "ADD_f32": 468,
+          "SOFTPLUS_f32_inplace": 468,
+          "MUL_f32_inplace": 1114,
+          "SIGMOID_f32": 468,
+          "gated_delta_net_f32": 468,
+          "RMS_NORM_MUL_inplace_wg1024": 569,
+          "SILU_f32": 468,
+          "ADD_f32_inplace": 1344,
+          "glu_swiglu_f32_split": 621,
+          "rope_f32_inplace": 312,
+          "set_rows_dstf16_vec4_i64idx": 312,
+          "flash_attn_vec_blk_kvt32_wg1024": 144,
+          "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 144,
+          "flash_attn_vec_reduce_dstf32_hsv256_wg128": 144,
+          "SIGMOID_f32_inplace": 153,
+          "mul_mat_reg_tile_q8_0_f32": 438,
+          "RMS_NORM_MUL_inplace_wg128": 78,
+          "RMS_NORM_MUL_wg128": 59,
+          "im2col": 2,
+          "mul_mat_reg_tile_f16_f16_vectorized": 2,
+          "upscale_src_f32_dst_f32_bilinear": 1,
+          "norm_src_f32_dst_f32": 25,
+          "mul_mat_reg_tile_f16_f32_vectorized": 50,
+          "rope_f32": 24,
+          "cpy_f32_f16": 24,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_hsqk64_hsv64_tile_sg32_32": 12,
+          "GELU_f32_inplace": 13,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_mask_hsqk256_hsv256_tile_sg32_32": 12
+        }
+      },
+      "gpuState": {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "pciDevice": "0x280310DE",
+        "driver": "610.47",
+        "gpuPercent": 25,
+        "usedMiB": 3123,
+        "freeMiB": 4827,
+        "totalMiB": 8188,
+        "at": "2026-12-29T13:35:09.416Z"
+      }
+    },
+    {
+      "file": "table.png",
+      "task": "table",
+      "raw": "<fcel>Item<fcel>Qty<nl><fcel>Tea<fcel>12<nl><fcel>Rice<fcel>7<nl>",
+      "finish": "stop",
+      "input": [
+        420,
+        210
+      ],
+      "usage": {
+        "completion_tokens": 36,
+        "prompt_tokens": 115,
+        "total_tokens": 151,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "table": [
+        [
+          "Item",
+          "Qty"
+        ],
+        [
+          "Tea",
+          "12"
+        ],
+        [
+          "Rice",
+          "7"
+        ]
+      ],
+      "during": {
+        "commands": {
+          "dispatch": 31279,
+          "submit": 544
+        },
+        "backendGraphCalls": {
+          "WebGPU": 40,
+          "CPU": 0
+        },
+        "nodes": {
+          "WebGPU": {
+            "GET_ROWS": 1559,
+            "RMS_NORM": 4485,
+            "MUL": 4744,
+            "FILL": 1404,
+            "CPY": 4236,
+            "MUL_MAT": 5941,
+            "CONCAT": 702,
+            "SSM_CONV": 702,
+            "UNARY": 3055,
+            "SCALE": 1404,
+            "ADD": 2676,
+            "GATED_DELTA_NET": 702,
+            "GLU": 936,
+            "ROPE": 492,
+            "SET_ROWS": 468,
+            "FLASH_ATTN_EXT": 246,
+            "CONT": 241,
+            "IM2COL": 2,
+            "UPSCALE": 1,
+            "NORM": 25
+          },
+          "CPU": {}
+        },
+        "gpuPipelines": {
+          "get_rows_q8_0": 38,
+          "RMS_NORM_MUL_wg1024": 2044,
+          "FILL_f32_inplace": 36,
+          "get_rows_f32_vec": 144,
+          "cpy_f32_f32": 1681,
+          "quantize_q8_q8_0_sg_reduce": 5436,
+          "mul_mat_vec_q8_0_f32_sg_reduce": 5436,
+          "concat_f32": 702,
+          "ssm_conv_f32_vec4": 702,
+          "SILU_f32_inplace": 702,
+          "rms_norm_src_f32_dst_f32": 1404,
+          "scale_inplace": 1404,
+          "ADD_f32": 702,
+          "SOFTPLUS_f32_inplace": 702,
+          "MUL_f32_inplace": 1660,
+          "SIGMOID_f32": 702,
+          "gated_delta_net_f32": 702,
+          "RMS_NORM_MUL_inplace_wg1024": 894,
+          "SILU_f32": 702,
+          "ADD_f32_inplace": 1968,
+          "glu_swiglu_f32_split": 933,
+          "rope_f32_inplace": 468,
+          "set_rows_dstf16_vec4_i64idx": 468,
+          "flash_attn_vec_blk_kvt32_wg1024": 228,
+          "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 228,
+          "flash_attn_vec_reduce_dstf32_hsv256_wg128": 228,
+          "SIGMOID_f32_inplace": 231,
+          "mul_mat_reg_tile_q8_0_f32": 438,
+          "RMS_NORM_MUL_inplace_wg128": 78,
+          "RMS_NORM_MUL_wg128": 59,
+          "im2col": 2,
+          "mul_mat_reg_tile_f16_f16_vectorized": 2,
+          "upscale_src_f32_dst_f32_bilinear": 1,
+          "norm_src_f32_dst_f32": 25,
+          "mul_mat_reg_tile_f16_f32_vectorized": 50,
+          "rope_f32": 24,
+          "cpy_f32_f16": 24,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_hsqk64_hsv64_tile_sg32_32": 12,
+          "GELU_f32_inplace": 13,
+          "flash_attn_tile_kf16_vf16_qf32_dstf32_mask_hsqk256_hsv256_tile_sg32_32": 6
+        }
+      },
+      "gpuState": {
+        "name": "NVIDIA GeForce RTX 4060 Ti",
+        "pciDevice": "0x280310DE",
+        "driver": "610.47",
+        "gpuPercent": 95,
+        "usedMiB": 3126,
+        "freeMiB": 4824,
+        "totalMiB": 8188,
+        "at": "2026-12-29T13:35:10.199Z"
+      }
+    }
+  ],
+  "inputOrigin": "Built-in crops only, new Chrome process offline before navigation",
+  "setup": {
+    "info": {
+      "name": "DT OCR 1.0",
+      "architecture": "qwen35",
+      "vision": true,
+      "layers": 24,
+      "vocab": 248320,
+      "context": 8192,
+      "backend": "WebGPU · 25/25 层",
+      "device": {
+        "requested": "webgpu",
+        "adapter": {
+          "vendor": "nvidia",
+          "architecture": "lovelace",
+          "device": "",
+          "description": "",
+          "isFallbackAdapter": false
+        },
+        "offloaded": 25,
+        "total": 25,
+        "vision": "WebGPU",
+        "kvRowsFusion": "disabled",
+        "layout": "CPU · WASM",
+        "language": "WebGPU",
+        "label": "WebGPU · 25/25 层"
+      },
+      "threads": 2,
+      "llamaCpp": "b13358-08c00f2",
+      "runtime": "wllama 4.1.0",
+      "deviceLog": [
+        "ggml_webgpu: adapter_info: vendor_id: 0 | vendor: nvidia | architecture: lovelace | device_id: 0 | name:  | device_desc:",
+        "llama_prepare_model_devices: using device WebGPU (WebGPU) (unknown id) - 2047 MiB free",
+        "load_tensors: offloaded 25/25 layers to GPU",
+        "load_tensors:       WebGPU model buffer size =   763.79 MiB",
+        "llama_context:        CPU  output buffer size =     0.95 MiB",
+        "llama_kv_cache:     WebGPU KV buffer size =    96.00 MiB",
+        "llama_memory_recurrent:     WebGPU RS buffer size =    19.27 MiB",
+        "resolve_fused_ops: Flash Attention enabled",
+        "resolve_fused_ops: layer 3 is assigned to device WebGPU but Flash Attention over K/V rows is assigned to device CPU (usually due to missing support)",
+        "resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled",
+        "resolve_fused_ops: resolving fused DeepSeek V4 HC support:",
+        "resolve_fused_ops: fused DeepSeek V4 HC pre enabled",
+        "resolve_fused_ops: fused DeepSeek V4 HC comb enabled",
+        "resolve_fused_ops: fused DeepSeek V4 HC post enabled",
+        "sched_reserve:     WebGPU compute buffer size =    31.09 MiB",
+        "sched_reserve:        CPU compute buffer size =     6.01 MiB",
+        "mtmd_backends: using WebGPU: WebGPU backend"
+      ]
+    },
+    "models": [
+      {
+        "key": "language",
+        "file": "DT-OCR-1.0-Q8_0.gguf",
+        "bytes": 811841472,
+        "sha256": "7fb72802edb68a9c6cff9e683a52871fc7a3d724ab6ea7d8887508a88fc70310",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --outtype q8_0 --no-mtp"
+      },
+      {
+        "key": "vision",
+        "file": "mmproj-DT-OCR-1.0-f16.gguf",
+        "bytes": 204986912,
+        "sha256": "28b0dfd5f04f30740fed1ec8629d2ca696b5540ef3e458e73f5b63bd51918b90",
+        "repo": "inclusionAI/DT-OCR-1.0",
+        "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+        "conversion": "llama.cpp 08c00f2 --mmproj --outtype f16"
+      },
+      {
+        "key": "layout",
+        "file": "PP-DocLayoutV4.onnx",
+        "bytes": 136832715,
+        "sha256": "47e158c877ba082674a00463e01a52aa84917f3ba5a2c77731688c85eb4b6e75",
+        "repo": "PaddlePaddle/PP-DocLayoutV4_onnx",
+        "revision": "beb3488e0d7f3a3610d5dc9c2277de8fbdf40d1c",
+        "remote": "inference.onnx"
+      }
+    ]
+  },
+  "loaded": {
+    "adapters": [
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      },
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      }
+    ],
+    "devices": [
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      }
+    ],
+    "hooks": [
+      {
+        "type": "CPU",
+        "index": 7208,
+        "functionIndex": 10401
+      },
+      {
+        "type": "WebGPU",
+        "index": 7560,
+        "functionIndex": 10286
+      }
+    ],
+    "graphs": {
+      "CPU": 0,
+      "WebGPU": 1
+    },
+    "nodes": {
+      "CPU": {},
+      "WebGPU": {
+        "GET_ROWS": 40,
+        "RMS_NORM": 115,
+        "MUL": 121,
+        "FILL": 36,
+        "CPY": 108,
+        "MUL_MAT": 151,
+        "CONCAT": 18,
+        "SSM_CONV": 18,
+        "UNARY": 78,
+        "SCALE": 36,
+        "ADD": 66,
+        "GATED_DELTA_NET": 18,
+        "GLU": 24,
+        "ROPE": 12,
+        "SET_ROWS": 12,
+        "FLASH_ATTN_EXT": 6,
+        "CONT": 6
+      }
+    },
+    "examples": {
+      "CPU": {},
+      "WebGPU": {
+        "GET_ROWS": [
+          "model.input_embed",
+          "node_10",
+          "node_29",
+          "node_81",
+          "node_100",
+          "node_152"
+        ],
+        "RMS_NORM": [
+          "norm-0",
+          "node_40",
+          "node_43",
+          "norm-1",
+          "node_111",
+          "node_114"
+        ],
+        "MUL": [
+          "attn_norm-0",
+          "gate-0",
+          "node_61",
+          "node_65",
+          "attn_post_norm-0",
+          "attn_norm-1"
+        ],
+        "FILL": [
+          "cache_r_l0 (reshaped) (view) (view)",
+          "cache_s_l0 (reshaped) (view) (view)",
+          "cache_r_l1 (reshaped) (view) (view)",
+          "cache_s_l1 (reshaped) (view) (view)",
+          "cache_r_l2 (reshaped) (view) (view)",
+          "cache_s_l2 (reshaped) (view) (view)"
+        ],
+        "CPY": [
+          "cache_r_l0 (reshaped) (view) (copy of  (view))",
+          "cache_r_l0 (view) (copy of node_10 (view))",
+          "cache_r_l0 (view) (copy of conv_input-0 (view))",
+          "cache_s_l0 (reshaped) (view) (copy of  (view))",
+          "cache_s_l0 (view) (copy of node_29 (view))",
+          "cache_s_l0 (view) (copy of new_state-0)"
+        ],
+        "MUL_MAT": [
+          "linear_attn_qkvz-0",
+          "beta_alpha-0",
+          "linear_attn_out-0",
+          "ffn_gate-0",
+          "ffn_up-0",
+          "ffn_out-0"
+        ],
+        "CONCAT": [
+          "conv_input-0",
+          "conv_input-1",
+          "conv_input-2",
+          "conv_input-4",
+          "conv_input-5",
+          "conv_input-6"
+        ],
+        "SSM_CONV": [
+          "conv_output_raw-0",
+          "conv_output_raw-1",
+          "conv_output_raw-2",
+          "conv_output_raw-4",
+          "conv_output_raw-5",
+          "conv_output_raw-6"
+        ],
+        "UNARY": [
+          "conv_output_silu-0",
+          "a_softplus-0",
+          "beta_sigmoid-0",
+          "node_64",
+          "conv_output_silu-1",
+          "a_softplus-1"
+        ],
+        "SCALE": [
+          "q_conv_predelta-0",
+          "k_conv_predelta-0",
+          "q_conv_predelta-1",
+          "k_conv_predelta-1",
+          "q_conv_predelta-2",
+          "k_conv_predelta-2"
+        ],
+        "ADD": [
+          "node_48",
+          "attn_residual-0",
+          "l_out-0",
+          "node_119",
+          "attn_residual-1",
+          "l_out-1"
+        ],
+        "GATED_DELTA_NET": [
+          "node_55",
+          "node_126",
+          "node_197",
+          "node_307",
+          "node_378",
+          "node_449"
+        ],
+        "GLU": [
+          "ffn_swiglu-0",
+          "ffn_swiglu-1",
+          "ffn_swiglu-2",
+          "ffn_swiglu-3",
+          "ffn_swiglu-4",
+          "ffn_swiglu-5"
+        ],
+        "ROPE": [
+          "Qcur-3",
+          "Kcur-3",
+          "Qcur-7",
+          "Kcur-7",
+          "Qcur-11",
+          "Kcur-11"
+        ],
+        "SET_ROWS": [
+          "cache_k_l3 (view)",
+          "cache_v_l3 (view)",
+          "cache_k_l7 (view)",
+          "cache_v_l7 (view)",
+          "cache_k_l11 (view)",
+          "cache_v_l11 (view)"
+        ],
+        "FLASH_ATTN_EXT": [
+          "node_242",
+          "node_494",
+          "node_746",
+          "node_998",
+          "node_1250",
+          "node_1502"
+        ],
+        "CONT": [
+          "gate_reshaped-3",
+          "gate_reshaped-7",
+          "gate_reshaped-11",
+          "gate_reshaped-15",
+          "gate_reshaped-19",
+          "gate_reshaped-23"
+        ]
+      }
+    },
+    "commands": {
+      "dispatch": 919,
+      "indirect": 0,
+      "submit": 22
+    },
+    "pipelines": {
+      "memset": 6,
+      "get_rows_q8_0": 1,
+      "RMS_NORM_MUL_wg1024": 54,
+      "FILL_f32_inplace": 36,
+      "get_rows_f32_vec": 39,
+      "cpy_f32_f32": 78,
+      "quantize_q8_q8_0_sg_reduce": 151,
+      "mul_mat_vec_q8_0_f32_sg_reduce": 151,
+      "concat_f32": 18,
+      "ssm_conv_f32_vec4": 18,
+      "SILU_f32_inplace": 18,
+      "rms_norm_src_f32_dst_f32": 36,
+      "scale_inplace": 36,
+      "ADD_f32": 18,
+      "SOFTPLUS_f32_inplace": 18,
+      "MUL_f32_inplace": 42,
+      "SIGMOID_f32": 18,
+      "gated_delta_net_f32": 18,
+      "RMS_NORM_MUL_inplace_wg1024": 25,
+      "SILU_f32": 18,
+      "ADD_f32_inplace": 48,
+      "glu_swiglu_f32_split": 24,
+      "rope_f32_inplace": 12,
+      "set_rows_dstf16_vec4_i64idx": 12,
+      "flash_attn_vec_blk_kvt32_wg1024": 6,
+      "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 6,
+      "flash_attn_vec_reduce_dstf32_hsv256_wg128": 6,
+      "SIGMOID_f32_inplace": 6
+    },
+    "errors": [],
+    "messages": [
+      "ggml_webgpu: adapter_info: vendor_id: 0 | vendor: nvidia | architecture: lovelace | device_id: 0 | name:  | device_desc:",
+      "llama_prepare_model_devices: using device WebGPU (WebGPU) (unknown id) - 2047 MiB free",
+      "load_tensors: offloading output layer to GPU",
+      "load_tensors: offloading 23 repeating layers to GPU",
+      "load_tensors: offloaded 25/25 layers to GPU",
+      "load_tensors:       WebGPU model buffer size =   763.79 MiB",
+      "llama_context:        CPU  output buffer size =     0.95 MiB",
+      "llama_kv_cache:     WebGPU KV buffer size =    96.00 MiB",
+      "llama_memory_recurrent:     WebGPU RS buffer size =    19.27 MiB",
+      "resolve_fused_ops: layer 3 is assigned to device WebGPU but Flash Attention over K/V rows is assigned to device CPU (usually due to missing support)",
+      "resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled",
+      "sched_reserve:     WebGPU compute buffer size =    31.09 MiB",
+      "sched_reserve:        CPU compute buffer size =     6.01 MiB",
+      "mtmd_backends: using WebGPU: WebGPU backend"
+    ]
+  },
+  "duringOcr": {
+    "commands": {
+      "dispatch": 61625,
+      "submit": 1071
+    },
+    "backendGraphCalls": {
+      "WebGPU": 80,
+      "CPU": 0
+    },
+    "nodes": {
+      "WebGPU": {
+        "GET_ROWS": 3077,
+        "RMS_NORM": 8855,
+        "MUL": 9392,
+        "FILL": 2772,
+        "CPY": 8388,
+        "MUL_MAT": 11783,
+        "CONCAT": 1386,
+        "SSM_CONV": 1386,
+        "UNARY": 6045,
+        "SCALE": 2772,
+        "ADD": 5388,
+        "GATED_DELTA_NET": 1386,
+        "GLU": 1848,
+        "ROPE": 996,
+        "SET_ROWS": 924,
+        "FLASH_ATTN_EXT": 498,
+        "CONT": 483,
+        "IM2COL": 6,
+        "UPSCALE": 3,
+        "NORM": 75
+      },
+      "CPU": {}
+    },
+    "gpuPipelines": {
+      "get_rows_q8_0": 74,
+      "RMS_NORM_MUL_wg1024": 3972,
+      "FILL_f32_inplace": 108,
+      "get_rows_f32_vec": 312,
+      "cpy_f32_f32": 3363,
+      "quantize_q8_q8_0_sg_reduce": 10268,
+      "mul_mat_vec_q8_0_f32_sg_reduce": 10268,
+      "concat_f32": 1386,
+      "ssm_conv_f32_vec4": 1386,
+      "SILU_f32_inplace": 1386,
+      "rms_norm_src_f32_dst_f32": 2772,
+      "scale_inplace": 2772,
+      "ADD_f32": 1386,
+      "SOFTPLUS_f32_inplace": 1386,
+      "MUL_f32_inplace": 3300,
+      "SIGMOID_f32": 1386,
+      "gated_delta_net_f32": 1386,
+      "RMS_NORM_MUL_inplace_wg1024": 1682,
+      "SILU_f32": 1386,
+      "ADD_f32_inplace": 3984,
+      "glu_swiglu_f32_split": 1839,
+      "rope_f32_inplace": 924,
+      "set_rows_dstf16_vec4_i64idx": 924,
+      "flash_attn_vec_blk_kvt32_wg1024": 438,
+      "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 438,
+      "flash_attn_vec_reduce_dstf32_hsv256_wg128": 438,
+      "SIGMOID_f32_inplace": 453,
+      "mul_mat_reg_tile_q8_0_f32": 1314,
+      "RMS_NORM_MUL_inplace_wg128": 234,
+      "RMS_NORM_MUL_wg128": 177,
+      "im2col": 6,
+      "mul_mat_reg_tile_f16_f16_vectorized": 6,
+      "upscale_src_f32_dst_f32_bilinear": 3,
+      "norm_src_f32_dst_f32": 75,
+      "mul_mat_reg_tile_f16_f32_vectorized": 150,
+      "rope_f32": 72,
+      "cpy_f32_f16": 72,
+      "flash_attn_tile_kf16_vf16_qf32_dstf32_hsqk64_hsv64_tile_sg32_32": 36,
+      "GELU_f32_inplace": 39,
+      "flash_attn_tile_kf16_vf16_qf32_dstf32_mask_hsqk256_hsv256_tile_sg32_32": 24
+    }
+  },
+  "after": {
+    "adapters": [
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      },
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      }
+    ],
+    "devices": [
+      {
+        "vendor": "nvidia",
+        "architecture": "lovelace",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false
+      }
+    ],
+    "hooks": [
+      {
+        "type": "CPU",
+        "index": 7208,
+        "functionIndex": 10401
+      },
+      {
+        "type": "WebGPU",
+        "index": 7560,
+        "functionIndex": 10286
+      }
+    ],
+    "graphs": {
+      "CPU": 0,
+      "WebGPU": 81
+    },
+    "nodes": {
+      "CPU": {},
+      "WebGPU": {
+        "GET_ROWS": 3117,
+        "RMS_NORM": 8970,
+        "MUL": 9513,
+        "FILL": 2808,
+        "CPY": 8496,
+        "MUL_MAT": 11934,
+        "CONCAT": 1404,
+        "SSM_CONV": 1404,
+        "UNARY": 6123,
+        "SCALE": 2808,
+        "ADD": 5454,
+        "GATED_DELTA_NET": 1404,
+        "GLU": 1872,
+        "ROPE": 1008,
+        "SET_ROWS": 936,
+        "FLASH_ATTN_EXT": 504,
+        "CONT": 489,
+        "IM2COL": 6,
+        "UPSCALE": 3,
+        "NORM": 75
+      }
+    },
+    "examples": {
+      "CPU": {},
+      "WebGPU": {
+        "GET_ROWS": [
+          "model.input_embed",
+          "node_10",
+          "node_29",
+          "node_81",
+          "node_100",
+          "node_152"
+        ],
+        "RMS_NORM": [
+          "norm-0",
+          "node_40",
+          "node_43",
+          "norm-1",
+          "node_111",
+          "node_114"
+        ],
+        "MUL": [
+          "attn_norm-0",
+          "gate-0",
+          "node_61",
+          "node_65",
+          "attn_post_norm-0",
+          "attn_norm-1"
+        ],
+        "FILL": [
+          "cache_r_l0 (reshaped) (view) (view)",
+          "cache_s_l0 (reshaped) (view) (view)",
+          "cache_r_l1 (reshaped) (view) (view)",
+          "cache_s_l1 (reshaped) (view) (view)",
+          "cache_r_l2 (reshaped) (view) (view)",
+          "cache_s_l2 (reshaped) (view) (view)"
+        ],
+        "CPY": [
+          "cache_r_l0 (reshaped) (view) (copy of  (view))",
+          "cache_r_l0 (view) (copy of node_10 (view))",
+          "cache_r_l0 (view) (copy of conv_input-0 (view))",
+          "cache_s_l0 (reshaped) (view) (copy of  (view))",
+          "cache_s_l0 (view) (copy of node_29 (view))",
+          "cache_s_l0 (view) (copy of new_state-0)"
+        ],
+        "MUL_MAT": [
+          "linear_attn_qkvz-0",
+          "beta_alpha-0",
+          "linear_attn_out-0",
+          "ffn_gate-0",
+          "ffn_up-0",
+          "ffn_out-0"
+        ],
+        "CONCAT": [
+          "conv_input-0",
+          "conv_input-1",
+          "conv_input-2",
+          "conv_input-4",
+          "conv_input-5",
+          "conv_input-6"
+        ],
+        "SSM_CONV": [
+          "conv_output_raw-0",
+          "conv_output_raw-1",
+          "conv_output_raw-2",
+          "conv_output_raw-4",
+          "conv_output_raw-5",
+          "conv_output_raw-6"
+        ],
+        "UNARY": [
+          "conv_output_silu-0",
+          "a_softplus-0",
+          "beta_sigmoid-0",
+          "node_64",
+          "conv_output_silu-1",
+          "a_softplus-1"
+        ],
+        "SCALE": [
+          "q_conv_predelta-0",
+          "k_conv_predelta-0",
+          "q_conv_predelta-1",
+          "k_conv_predelta-1",
+          "q_conv_predelta-2",
+          "k_conv_predelta-2"
+        ],
+        "ADD": [
+          "node_48",
+          "attn_residual-0",
+          "l_out-0",
+          "node_119",
+          "attn_residual-1",
+          "l_out-1"
+        ],
+        "GATED_DELTA_NET": [
+          "node_55",
+          "node_126",
+          "node_197",
+          "node_307",
+          "node_378",
+          "node_449"
+        ],
+        "GLU": [
+          "ffn_swiglu-0",
+          "ffn_swiglu-1",
+          "ffn_swiglu-2",
+          "ffn_swiglu-3",
+          "ffn_swiglu-4",
+          "ffn_swiglu-5"
+        ],
+        "ROPE": [
+          "Qcur-3",
+          "Kcur-3",
+          "Qcur-7",
+          "Kcur-7",
+          "Qcur-11",
+          "Kcur-11"
+        ],
+        "SET_ROWS": [
+          "cache_k_l3 (view)",
+          "cache_v_l3 (view)",
+          "cache_k_l7 (view)",
+          "cache_v_l7 (view)",
+          "cache_k_l11 (view)",
+          "cache_v_l11 (view)"
+        ],
+        "FLASH_ATTN_EXT": [
+          "node_242",
+          "node_494",
+          "node_746",
+          "node_998",
+          "node_1250",
+          "node_1502"
+        ],
+        "CONT": [
+          "gate_reshaped-3",
+          "gate_reshaped-7",
+          "gate_reshaped-11",
+          "gate_reshaped-15",
+          "gate_reshaped-19",
+          "gate_reshaped-23"
+        ],
+        "IM2COL": [
+          "node_0",
+          "node_7"
+        ],
+        "UPSCALE": [
+          "node_23"
+        ],
+        "NORM": [
+          "node_31",
+          "node_51",
+          "node_60",
+          "node_80",
+          "node_89",
+          "node_109"
+        ]
+      }
+    },
+    "commands": {
+      "dispatch": 62544,
+      "indirect": 0,
+      "submit": 1093
+    },
+    "pipelines": {
+      "memset": 6,
+      "get_rows_q8_0": 75,
+      "RMS_NORM_MUL_wg1024": 4026,
+      "FILL_f32_inplace": 144,
+      "get_rows_f32_vec": 351,
+      "cpy_f32_f32": 3441,
+      "quantize_q8_q8_0_sg_reduce": 10419,
+      "mul_mat_vec_q8_0_f32_sg_reduce": 10419,
+      "concat_f32": 1404,
+      "ssm_conv_f32_vec4": 1404,
+      "SILU_f32_inplace": 1404,
+      "rms_norm_src_f32_dst_f32": 2808,
+      "scale_inplace": 2808,
+      "ADD_f32": 1404,
+      "SOFTPLUS_f32_inplace": 1404,
+      "MUL_f32_inplace": 3342,
+      "SIGMOID_f32": 1404,
+      "gated_delta_net_f32": 1404,
+      "RMS_NORM_MUL_inplace_wg1024": 1707,
+      "SILU_f32": 1404,
+      "ADD_f32_inplace": 4032,
+      "glu_swiglu_f32_split": 1863,
+      "rope_f32_inplace": 936,
+      "set_rows_dstf16_vec4_i64idx": 936,
+      "flash_attn_vec_blk_kvt32_wg1024": 444,
+      "flash_attn_vec_kf16_vf16_qf32_dstf32_mask_k_direct_v_direct_hsqk256_h_mask_blk_dsplit4": 444,
+      "flash_attn_vec_reduce_dstf32_hsv256_wg128": 444,
+      "SIGMOID_f32_inplace": 459,
+      "mul_mat_reg_tile_q8_0_f32": 1314,
+      "RMS_NORM_MUL_inplace_wg128": 234,
+      "RMS_NORM_MUL_wg128": 177,
+      "im2col": 6,
+      "mul_mat_reg_tile_f16_f16_vectorized": 6,
+      "upscale_src_f32_dst_f32_bilinear": 3,
+      "norm_src_f32_dst_f32": 75,
+      "mul_mat_reg_tile_f16_f32_vectorized": 150,
+      "rope_f32": 72,
+      "cpy_f32_f16": 72,
+      "flash_attn_tile_kf16_vf16_qf32_dstf32_hsqk64_hsv64_tile_sg32_32": 36,
+      "GELU_f32_inplace": 39,
+      "flash_attn_tile_kf16_vf16_qf32_dstf32_mask_hsqk256_hsv256_tile_sg32_32": 24
+    },
+    "errors": [],
+    "messages": [
+      "ggml_webgpu: adapter_info: vendor_id: 0 | vendor: nvidia | architecture: lovelace | device_id: 0 | name:  | device_desc:",
+      "llama_prepare_model_devices: using device WebGPU (WebGPU) (unknown id) - 2047 MiB free",
+      "load_tensors: offloading output layer to GPU",
+      "load_tensors: offloading 23 repeating layers to GPU",
+      "load_tensors: offloaded 25/25 layers to GPU",
+      "load_tensors:       WebGPU model buffer size =   763.79 MiB",
+      "llama_context:        CPU  output buffer size =     0.95 MiB",
+      "llama_kv_cache:     WebGPU KV buffer size =    96.00 MiB",
+      "llama_memory_recurrent:     WebGPU RS buffer size =    19.27 MiB",
+      "resolve_fused_ops: layer 3 is assigned to device WebGPU but Flash Attention over K/V rows is assigned to device CPU (usually due to missing support)",
+      "resolve_fused_ops: Flash Attention over K/V rows not supported, set to disabled",
+      "sched_reserve:     WebGPU compute buffer size =    31.09 MiB",
+      "sched_reserve:        CPU compute buffer size =     6.01 MiB",
+      "mtmd_backends: using WebGPU: WebGPU backend",
+      "reserve_compute_meta: graph splits = 1, nodes = 388"
+    ]
+  },
+  "completedAt": "2026-12-29T13:35:11.090Z"
+}

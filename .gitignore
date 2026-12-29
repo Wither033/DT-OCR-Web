@@ -1,0 +1,15 @@
+.work/
+node_modules/
+runtime/
+exports/
+release/
+web/vendor/
+web/models/
+web/offline-index.js
+*.log
+*.tmp
+*.zip
+!evidence/**/*.zip
+*.safetensors
+*.part
+__pycache__/

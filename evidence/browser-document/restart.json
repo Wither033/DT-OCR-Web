@@ -1,0 +1,45 @@
+{
+  "online": false,
+  "isolated": true,
+  "serviceWorker": true,
+  "modelsCached": true,
+  "staticServerClosedBeforeNavigation": true,
+  "chrome": "159.0.8154.113",
+  "engine": {
+    "name": "DT OCR 1.0",
+    "architecture": "qwen35",
+    "vision": true,
+    "layers": 24,
+    "vocab": 248320,
+    "context": 8192,
+    "backend": "CPU · WASM",
+    "threads": 4,
+    "llamaCpp": "b13358-08c00f2",
+    "runtime": "wllama 4.1.0",
+    "deviceLog": [
+      "ggml_webgpu: Failed to get an adapter: WebGPU not available on this browser (requestAdapter returned null)",
+      "load_tensors: offloaded 0/25 layers to GPU",
+      "mtmd_backends: using CPU backend"
+    ]
+  },
+  "expectedDigits": "323874",
+  "raw": "Code 323874",
+  "finish": "stop",
+  "externalRequests": 0,
+  "errors": [],
+  "completedAt": "2026-12-29T13:07:43.908Z",
+  "document": {
+    "pages": 2,
+    "regions": 17,
+    "stops": 13,
+    "files": [
+      "document.md",
+      "formulas/page-001-block-006.tex",
+      "formulas/page-002-block-007.tex",
+      "result.json",
+      "tables/page-001-block-003.csv",
+      "tables/page-001-block-003.html",
+      "tables/page-001-block-003.otsl"
+    ]
+  }
+}

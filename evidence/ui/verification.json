@@ -1,0 +1,29 @@
+{
+  "browser": "159.0.8154.113",
+  "chinese": "离线测试 24680",
+  "formula": "\\[\nx ^ { 2 } + y ^ { 2 } = z ^ { 2 }\n\\]\n",
+  "table": "ItemQtyTea12Rice7",
+  "externalRequests": 0,
+  "errors": [],
+  "verified": [
+    "open PDF",
+    "automatic layout",
+    "manual crop",
+    "resize",
+    "rotate",
+    "reorder",
+    "edit",
+    "table cell edit and restore",
+    "cancel",
+    "retry",
+    "table",
+    "formula",
+    "text",
+    "JSON",
+    "CSV",
+    "Markdown",
+    "TeX",
+    "ZIP"
+  ],
+  "completedAt": "2026-12-29T12:55:22.946Z"
+}
