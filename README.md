@@ -36,7 +36,7 @@ These are functional runs on the included samples; see the [device logs and vali
 
 ### Windows portable package
 
-The complete offline package includes the browser runtime, local Node.js static launcher and all three model files (about 1.2 GB). Extract it into a writable folder and launch:
+Download the [v0.2.0 Windows portable package](https://github.com/Wither033/DT-OCR-Web/releases/tag/v0.2.0) (about 1.2 GB), which includes the browser runtime, local Node.js static launcher and all three model files. Extract it into a writable folder and launch:
 
 - **Start-DT-OCR-WebGPU.cmd** for hardware acceleration.
 - **Start-DT-OCR.cmd** for CPU WASM.

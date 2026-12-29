@@ -10,7 +10,7 @@
 
 ## Windows 离线包
 
-1. 将 `DT-OCR-Web-0.2.0-windows-x64.zip` 完整解压到可写的固定目录，例如 `V:\Apps\DT-OCR-Web`。电脑上需要较新的 64 位 Chrome 或 Edge。实测环境为 Windows x64 和 Chrome 159。
+1. 从 [v0.2.0 Release](https://github.com/Wither033/DT-OCR-Web/releases/tag/v0.2.0) 下载 `DT-OCR-Web-0.2.0-windows-x64.zip`，完整解压到可写的固定目录，例如 `V:\Apps\DT-OCR-Web`。电脑上需要较新的 64 位 Chrome 或 Edge。实测环境为 Windows x64 和 Chrome 159。
 2. 双击 **Start-DT-OCR-WebGPU.cmd** 使用显卡，或双击 **Start-DT-OCR.cmd** 使用 CPU。程序会打开独立的浏览器窗口。保持启动窗口开启，完成后关闭浏览器窗口即可退出。
 3. 先点首页的 **中文** 示例，再点 **开始识别**。首次启动要校验和加载约 1.15 GB 权重，慢速磁盘可能需要几分钟。看到“离线测试 24680”后，可以试用 **双页 PDF**。
 4. 选择 **完整包 ZIP** 并导出。专用窗口默认将文件保存到项目的 `exports/` 目录。刷新、替换或关闭文档前请先导出，未保存的校对稿不会自动恢复。
